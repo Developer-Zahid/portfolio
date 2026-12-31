@@ -1,769 +1,1991 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Zahid Hasan Munna, Webflow developer</title>
-<meta name="description" content="Portfolio of Zahid Hasan Munna, front-end developer and Webflow specialist in Dhaka.">
-<style>
-:root{color-scheme:light dark;--settings--viewport-min:23.4375;--settings--viewport-max:90;--settings--z-bar:20;--settings--z-canvas:98;--settings--z-panel:99;--settings--z-alert:100;
---colors--background:#fff;--colors--text-primary:#111;--colors--text-secondary:#666;--colors--border:#e6e6e6;--colors--surface:#efefef;--colors--accent:#2f55e0;
---font-family--primary:"OpenMono",ui-monospace,monospace;--font-sizes--text-sm:0.8rem;--font-sizes--text-regular:0.95rem;--font-sizes--text-meta:0.85rem;--font-sizes--text-footer:0.9rem;--font-sizes--role:1rem;--font-sizes--card-title:1.1rem;--font-sizes--card-cover:1.2rem;--font-sizes--nav-mobile:0.6rem;--font-sizes--heading-h2:1.3rem;--font-sizes--heading-h1:2rem;
---sizes--space-2xs:0.25rem;--sizes--space-xs:0.5rem;--sizes--space-sm:1rem;--sizes--space-md:1.5rem;--sizes--space-lg:2.5rem;--sizes--radius:0.5rem;--sizes--line:0.0625rem;--sizes--column:14rem;--sizes--measure:42rem;--sizes--card:16rem;--sizes--panel:14.375rem;--sizes--panel-mobile:12rem;--sizes--touch:2.75rem;--sizes--leading:1.7;--sizes--leading-intro:1.9;--sizes--leading-text:1.8;--sizes--gutter:1.25rem;
---motion--duration-fast:150ms;--motion--ease:ease}
-@media (prefers-color-scheme:dark){:root{--colors--background:#111;--colors--text-primary:#ededed;--colors--text-secondary:#999;--colors--border:#2a2a2a;--colors--surface:#222;--colors--accent:#8fb0ff;}}
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-@font-face{font-family:'OpenMono';src:url('./assets/fonts/OpenMono/OpenMono-Regular-latin.woff2') format('woff2');font-weight:400;font-stretch:100%;font-style:normal;font-display:swap;unicode-range:U+0000-017F,U+0192,U+0218-021B,U+02BB-02BC,U+02C6-02DD,U+0300-0304,U+0306-0308,U+030A-030C,U+0327-0328,U+2000-206F,U+20AC,U+2122,U+2190-2199,U+21B5,U+2212,U+221E,U+2248,U+2260-2265,U+2303-2318,U+232B,U+238B,U+23CE,U+2500-259F,U+25A0-25CF,U+26A0,U+2713-2717,U+276F,U+10C0DE}
-@font-face{font-family:'OpenMono';src:url('./assets/fonts/OpenMono/OpenMono-Bold-latin.woff2') format('woff2');font-weight:700;font-stretch:100%;font-style:normal;font-display:swap;unicode-range:U+0000-017F,U+0192,U+0218-021B,U+02BB-02BC,U+02C6-02DD,U+0300-0304,U+0306-0308,U+030A-030C,U+0327-0328,U+2000-206F,U+20AC,U+2122,U+2190-2199,U+21B5,U+2212,U+221E,U+2248,U+2260-2265,U+2303-2318,U+232B,U+238B,U+23CE,U+2500-259F,U+25A0-25CF,U+26A0,U+2713-2717,U+276F,U+10C0DE}
-</style>
-<style>
-.u-list-unstyled{list-style-type:none}
-.u-flex-shrink-0{flex-shrink:0}
-.u-spacing-block{padding-top:var(--sizes--space-lg);padding-bottom:var(--sizes--space-lg)}
-.u-spacing-inline{padding-left:var(--sizes--gutter);padding-right:var(--sizes--gutter)}
-.u-heading-h1{font-size:var(--font-sizes--heading-h1);line-height:1.1}
-.u-heading-h2{font-size:var(--font-sizes--heading-h2)}
-</style>
-<style>
-.section-projects,.section-experience,.section-reviews,.section-skills,.section-certifications{scroll-margin-top:4rem}
-.page_body{background-color:var(--colors--background);color:var(--colors--text-primary);font-family:var(--font-family--primary);font-size:var(--font-sizes--text-regular);line-height:var(--sizes--leading)}
-.page_body.cc-playing{overflow:hidden;user-select:none;padding-right:var(--sizes--panel)}
-.container{margin:0 auto;max-width:952px}
-.icon{width:1.05em;height:1.05em;vertical-align:-0.15em}
-.skip-link{position:absolute;left:-999rem;color:var(--colors--accent)}
-.skip-link:focus{left:var(--sizes--space-sm);top:var(--sizes--space-sm)}
-.navbar_component{position:sticky;top:0;z-index:var(--settings--z-bar);background-color:var(--colors--background);padding:0 var(--sizes--gutter)}
-.navbar_component.cc-playing{position:static}
-.navbar_brand{font-weight:700}
-.navbar_link,.hero_social-link,.work_link{color:var(--colors--text-secondary);text-decoration:none}
-.hero_social-link{padding:var(--sizes--space-2xs) 0}
-.navbar_link,.hero_social-link{display:flex;align-items:center;column-gap:var(--sizes--space-xs)}
-.hero_mail,.reviews_link{color:var(--colors--text-primary)}
-.navbar_link:hover,.hero_social-link:hover,.hero_mail:hover,.reviews_link:hover,.work_link:hover{color:var(--colors--accent)}
-.hero_title{margin:4rem 0 var(--sizes--space-md);letter-spacing:-0.02em}
-.hero_text{color:var(--colors--text-secondary);max-width:44rem;line-height:var(--sizes--leading-intro)}
-.hero_text.cc-contact{margin-top:var(--sizes--gutter)}
-.hero_button{display:inline-flex;align-items:center;margin-top:2.25rem;column-gap:var(--sizes--space-sm);padding:0.75rem var(--sizes--gutter)}
-.section-hero{padding-top:var(--sizes--space-md);padding-bottom:3rem}
-.button{--_hover-color:var(--colors--accent);--_hover-border:var(--colors--accent);--_hover-bg:var(--colors--surface);min-height:var(--sizes--touch);padding:var(--sizes--space-xs) var(--sizes--space-sm);border-radius:var(--sizes--radius);color:var(--colors--text-primary);background-color:var(--colors--background);font-family:inherit;font-size:inherit;text-decoration:none;cursor:pointer}
-.button:active,.button:focus-visible{color:var(--_hover-color);border-top-color:var(--_hover-border);border-right-color:var(--_hover-border);border-bottom-color:var(--_hover-border);border-left-color:var(--_hover-border);background-color:var(--_hover-bg)}
-.projects_title,.experience_title,.reviews_title,.skills_title,.certifications_title{display:flex;align-items:center;column-gap:0.65rem;margin-bottom:var(--sizes--gutter)}
-.tabs_list{display:inline-flex;max-width:100%;overflow-x:auto;margin-bottom:var(--sizes--space-md);padding:0.3rem;column-gap:var(--sizes--space-2xs);border-radius:0.625rem;background-color:color-mix(in srgb,var(--colors--text-primary) 4%,var(--colors--background))}
-.tabs_option{position:relative;cursor:pointer}
-.tabs_input{position:absolute;opacity:0}
-.tabs_label{display:block;color:var(--colors--text-secondary);font-size:var(--font-sizes--text-sm);text-transform:uppercase;white-space:nowrap;padding:0.45rem 0.9rem;border-radius:0.375rem;letter-spacing:0.04em}
-.tabs_input:checked+.tabs_label{color:var(--colors--text-primary);font-weight:700;background-color:color-mix(in srgb,var(--colors--text-primary) 10%,var(--colors--background))}
-.tabs_input:focus-visible+.tabs_label{outline-width:0.125rem;outline-style:solid;outline-color:var(--colors--accent)}
-.work_list{display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--sizes--card),1fr));column-gap:var(--sizes--space-sm);row-gap:2rem}
-.work_item[hidden]{display:none}
-.work_cover{position:relative;display:grid;place-items:center;aspect-ratio:16/10;overflow:hidden;border-radius:var(--sizes--radius);color:var(--colors--text-primary);font-weight:700;margin-bottom:0.75rem;padding:var(--sizes--space-sm);text-align:center;font-size:var(--font-sizes--card-cover);border-width:var(--sizes--line);border-style:solid;border-color:var(--colors--border);background-color:color-mix(in srgb,var(--colors--text-primary) 8%,var(--colors--background))}
-.work_img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover;object-position:top}
-.work_title{color:var(--colors--text-primary);display:inline;margin-top:0;font-size:var(--font-sizes--card-title)}
-.work_link:hover .work_title{color:var(--colors--accent)}
-.work_text{display:block}
-.job_item,.review_item{display:grid;grid-template-columns:var(--sizes--column) 1fr;row-gap:var(--sizes--space-xs);column-gap:2rem;padding:1.75rem 0}
-.job_company,.review_name{display:block}
-.job_date,.review_place,.reviews_intro{color:var(--colors--text-secondary);font-size:var(--font-sizes--text-meta)}
-.reviews_intro{font-size:var(--font-sizes--text-regular)}
-.job_role{font-size:var(--font-sizes--role)}
-.job_text,.job_points{max-width:var(--sizes--measure);color:var(--colors--text-secondary);line-height:var(--sizes--leading-text);margin-top:var(--sizes--space-xs)}
-.job_points{padding-left:1.1rem}
-.job_point{margin-top:0.35rem}
-.review_quote{max-width:var(--sizes--measure);line-height:var(--sizes--leading-text);margin-top:var(--sizes--space-xs)}
-.review_stars{display:flex;column-gap:0.15rem}
-.skills_group{margin-bottom:0}
-.skills_name{margin-bottom:var(--sizes--space-xs);font-size:var(--font-sizes--text-regular);margin:var(--sizes--space-sm) 0 0}
-.skills_tag{padding:0.1rem 0.45rem;border-radius:0.125rem;font-size:var(--font-sizes--text-meta);background-color:color-mix(in srgb,var(--colors--text-primary) 9%,var(--colors--background))}
-.cert_link{display:inline-flex;align-items:center;column-gap:0.45rem}
-.cert_link.button{font-size:var(--font-sizes--text-meta);min-height:0;padding:0.45rem 0.7rem;border-radius:0.375rem;background-color:color-mix(in srgb,var(--colors--text-primary) 6%,var(--colors--background))}
-.footer_component{padding:0 var(--sizes--gutter);font-size:var(--font-sizes--text-footer)}
-.footer_layout{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding-top:var(--sizes--space-md);padding:var(--sizes--space-md) 0;column-gap:0.75rem;row-gap:0.75rem}
-.footer_text{color:var(--colors--text-secondary)}
-.footer_button{display:inline-flex;align-items:center;column-gap:var(--sizes--space-xs);padding:var(--sizes--space-xs) var(--sizes--space-sm);background-color:transparent}
-.game_canvas{position:fixed;top:0;left:0;z-index:var(--settings--z-canvas);pointer-events:none}
-.game_panel{position:fixed;top:0;right:0;bottom:0;z-index:var(--settings--z-panel);width:var(--sizes--panel);display:flex;flex-direction:column;justify-content:space-between;padding:var(--sizes--space-sm);background-color:var(--colors--background);font-size:var(--font-sizes--text-sm);text-transform:uppercase}
-.game_control{display:flex;align-items:center;column-gap:var(--sizes--space-xs);min-height:var(--sizes--touch);border-style:none;background-color:transparent;color:inherit;font-family:inherit;text-transform:uppercase;cursor:pointer}
-.game_pad{display:grid;grid-template-columns:repeat(3,var(--sizes--touch));justify-content:center;row-gap:var(--sizes--space-2xs);column-gap:var(--sizes--space-2xs)}
-.game_key{display:grid;place-items:center;height:var(--sizes--touch);border-style:none;background-color:var(--colors--surface);color:inherit;cursor:pointer}
-.game_key.cc-up{grid-column-start:2}
-.game_key.cc-left{grid-column-start:1;grid-row-start:2}
-.game_key.cc-down{grid-column-start:2;grid-row-start:2}
-.game_key.cc-right{grid-column-start:3;grid-row-start:2}
-.game_key:active,.game_key.cc-on{background-color:var(--colors--text-primary);color:var(--colors--background)}
-.game_message{display:block;height:5rem;overflow:hidden}
-.game_stat{display:flex;justify-content:space-between;column-gap:var(--sizes--space-sm)}
-.game_end{position:fixed;top:var(--sizes--space-sm);left:var(--sizes--space-sm);z-index:var(--settings--z-alert);max-width:var(--sizes--card);padding:var(--sizes--space-sm);background-color:var(--colors--background)}
-.navbar_layout{display:flex;flex-wrap:wrap;row-gap:var(--sizes--space-xs);column-gap:var(--sizes--space-sm);justify-content:space-between;align-items:center;padding:0.9rem 0;border-bottom-width:var(--sizes--line);border-bottom-style:solid;border-bottom-color:var(--colors--border)}
-.navbar_menu{display:flex;flex-wrap:wrap;row-gap:var(--sizes--space-xs);column-gap:var(--sizes--gutter)}
-.hero_social{display:flex;flex-wrap:wrap;margin-top:2rem;row-gap:1rem;column-gap:1.75rem}
-.skills_list{display:flex;flex-wrap:wrap;row-gap:var(--sizes--space-xs);column-gap:var(--sizes--space-xs);;margin-top:var(--sizes--space-xs);row-gap:0.45rem;column-gap:0.45rem}
-.cert_list{display:flex;flex-wrap:wrap;row-gap:var(--sizes--space-xs);column-gap:var(--sizes--space-xs);;row-gap:0.6rem;column-gap:0.6rem}
-.footer_layout{border-top-width:var(--sizes--line);border-top-style:solid;border-top-color:var(--colors--border)}
-.job_item+.job_item,.review_item+.review_item{border-top-width:var(--sizes--line);border-top-style:dashed;border-top-color:var(--colors--border)}
-.button{border-top-width:var(--sizes--line);border-top-style:solid;border-top-color:var(--colors--border)}
-.button{border-right-width:var(--sizes--line);border-right-style:solid;border-right-color:var(--colors--border)}
-.button{border-bottom-width:var(--sizes--line);border-bottom-style:solid;border-bottom-color:var(--colors--border)}
-.button{border-left-width:var(--sizes--line);border-left-style:solid;border-left-color:var(--colors--border)}
-.tabs_list{border-top-width:var(--sizes--line);border-top-style:solid;border-top-color:var(--colors--border)}
-.tabs_list{border-right-width:var(--sizes--line);border-right-style:solid;border-right-color:var(--colors--border)}
-.tabs_list{border-bottom-width:var(--sizes--line);border-bottom-style:solid;border-bottom-color:var(--colors--border)}
-.tabs_list{border-left-width:var(--sizes--line);border-left-style:solid;border-left-color:var(--colors--border)}
-.game_end{border-top-width:var(--sizes--line);border-top-style:solid;border-top-color:var(--colors--border)}
-.game_end{border-right-width:var(--sizes--line);border-right-style:solid;border-right-color:var(--colors--border)}
-.game_end{border-bottom-width:var(--sizes--line);border-bottom-style:solid;border-bottom-color:var(--colors--border)}
-.game_end{border-left-width:var(--sizes--line);border-left-style:solid;border-left-color:var(--colors--border)}
-.game_panel{border-left-width:var(--sizes--line);border-left-style:solid;border-left-color:var(--colors--border)}
-.navbar_icon.icon{display:none}
-.hero_button.button{background-color:var(--colors--text-primary);color:var(--colors--background);padding:0.75rem var(--sizes--gutter);border-color:var(--colors--text-primary)}
-.hero_button.button:focus-visible{outline-width:0.125rem;outline-style:solid;outline-color:var(--colors--accent);outline-offset:0.125rem}
-.game_stats{min-width:8rem}
-.section_layout{border-top-width:var(--sizes--line);border-top-style:solid;border-top-color:var(--colors--border)}
-.navbar_component{margin-top:var(--sizes--gutter)}
-@media (hover:hover) and (pointer:fine){.button:hover{color:var(--_hover-color);border-top-color:var(--_hover-border);border-right-color:var(--_hover-border);border-bottom-color:var(--_hover-border);border-left-color:var(--_hover-border);background-color:var(--_hover-bg)}}
-@media (prefers-reduced-motion:no-preference){.button{transition-property:color,background-color,border-color;transition-duration:var(--motion--duration-fast);transition-timing-function:var(--motion--ease)}}
-@media screen and (max-width:767px){
-.page_body.cc-playing{padding-right:0}
-.navbar_component{position:static}
-.navbar_component{margin-top:0;padding:0}
-.navbar_layout{padding:0;border-bottom-style:none}
-.navbar_brand{display:none}
-.navbar_menu{border-top-width:var(--sizes--line);border-top-style:solid;border-top-color:var(--colors--border);position:fixed;left:0;right:0;bottom:0;z-index:var(--settings--z-bar);flex-wrap:nowrap;column-gap:0;padding:var(--sizes--space-2xs) 0 env(safe-area-inset-bottom,0rem);background-color:var(--colors--background)}
-.navbar_menu.cc-playing{display:none}
-.navbar_item{flex-grow:1;flex-basis:0}
-.navbar_icon.icon{display:block;width:1.25rem;height:1.25rem}
-.navbar_link{padding:0.35rem 0;row-gap:0.2rem;flex-direction:column;min-height:var(--sizes--touch);font-size:var(--font-sizes--nav-mobile)}
-.footer_component{padding-bottom:5rem}
-.job_item,.review_item{grid-template-columns:1fr}
-.game_panel{top:auto;left:0;width:auto;height:var(--sizes--panel-mobile);flex-direction:row;flex-wrap:wrap;column-gap:var(--sizes--space-sm);overflow-y:auto}
-.game_message{height:auto;width:100%;order:1}
-.game_actions{display:flex;width:100%;justify-content:space-between}
-.game_stats{flex-grow:1}
-}
-</style>
-</head>
-<body class="page_body">
-<div class="page-wrapper">
-<header class="navbar_component">
-<a class="skip-link" href="#main">Skip to content</a>
-<nav class="container" aria-label="Main"><div class="navbar_layout"><b class="navbar_brand" data-food>Zahid Hasan Munna</b><ul class="navbar_menu u-list-unstyled" role="list"><li class="navbar_item"><a class="navbar_link" href="#projects" data-food><svg aria-hidden="true" class="navbar_icon icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"></path></svg>Projects</a></li><li class="navbar_item"><a class="navbar_link" href="#experience" data-food><svg aria-hidden="true" class="navbar_icon icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M12 12h.01"></path> <path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path> <path d="M22 13a18.15 18.15 0 0 1-20 0"></path> <rect height="14" rx="2" width="20" x="2" y="6"></rect></svg>Experience</a></li><li class="navbar_item"><a class="navbar_link" href="#reviews" data-food><svg aria-hidden="true" class="navbar_icon icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"></path></svg>Reviews</a></li><li class="navbar_item"><a class="navbar_link" href="#skills" data-food><svg aria-hidden="true" class="navbar_icon icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"></path></svg>Skills</a></li><li class="navbar_item"><a class="navbar_link" href="#certifications" data-food><svg aria-hidden="true" class="navbar_icon icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"></path> <circle cx="12" cy="8" r="6"></circle></svg>Certificates</a></li></ul></div></nav>
-</header>
-<main class="main_component" id="main">
-<section class="section-hero u-spacing-block u-spacing-inline" id="hero" aria-labelledby="hero_title">
-<div class="container">
-<h1 class="hero_title u-heading-h1" id="hero_title" data-food>Hi, I’m Zahid.</h1>
-<p class="hero_text" data-food>I’m a front-end developer and Lead Webflow Developer at Tinyflow and co-founder of Flowmania, based in Dhaka. I build websites, and tools for building them. 5+ years, 30+ Webflow projects and 50+ custom-coded projects. Open to remote and on-site work.</p>
-<p class="hero_text cc-contact" data-food>Say hi at <a class="hero_mail" href="mailto:developerzahidhasanmunna@gmail.com" data-food>developerzahidhasanmunna@gmail.com</a></p>
-<ul class="hero_social u-list-unstyled" role="list"><li class="hero_social-item"><a class="hero_social-link" href="https://github.com/Developer-Zahid" target="_blank" rel="['noopener']" data-food><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M18 19a5 5 0 0 1-5-5v8"></path> <path d="M9 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v5"></path> <circle cx="13" cy="12" r="2"></circle> <circle cx="20" cy="19" r="2"></circle></svg>GitHub</a></li><li class="hero_social-item"><a class="hero_social-link" href="https://www.linkedin.com/in/zahid-hasan-munna/" target="_blank" rel="['noopener']" data-food><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M12 12h.01"></path> <path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path> <path d="M22 13a18.15 18.15 0 0 1-20 0"></path> <rect height="14" rx="2" width="20" x="2" y="6"></rect></svg>LinkedIn</a></li><li class="hero_social-item"><a class="hero_social-link" href="https://x.com/ZahidHa45112113" target="_blank" rel="['noopener']" data-food><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle> <path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"></path></svg>X</a></li><li class="hero_social-item"><a class="hero_social-link" href="https://www.youtube.com/@frontend-css-simplified" target="_blank" rel="['noopener']" data-food><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z"></path> <circle cx="12" cy="12" r="10"></circle></svg>YouTube</a></li><li class="hero_social-item"><a class="hero_social-link" href="https://codepen.io/DeveloperZahid" target="_blank" rel="['noopener']" data-food><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="m18 16 4-4-4-4"></path> <path d="m6 8-4 4 4 4"></path> <path d="m14.5 4-5 16"></path></svg>CodePen</a></li><li class="hero_social-item"><a class="hero_social-link" href="https://wa.me/8801992409030" target="_blank" rel="['noopener']" data-food><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"></path></svg>WhatsApp</a></li></ul>
-<a class="hero_button button" download="Zahid-Hasan-Munna-Resume.pdf" href="Zahid-Hasan-Munna-Resume.pdf" data-food><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M12 15V3"></path> <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path> <path d="m7 10 5 5 5-5"></path></svg>Download resume</a>
-</div>
-</section>
-<section class="section-projects u-spacing-inline" id="projects" aria-labelledby="projects_title">
-<div class="container section_layout u-spacing-block">
-<h2 class="projects_title u-heading-h2" id="projects_title" data-food><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z"></path></svg>Projects</h2>
-<div class="tabs_list" id="filters" role="radiogroup" aria-label="Filter projects"></div>
-<ul class="work_list u-list-unstyled" id="work" role="list"></ul>
-</div>
-</section>
-<section class="section-experience u-spacing-inline" id="experience" aria-labelledby="experience_title">
-<div class="container section_layout u-spacing-block">
-<h2 class="experience_title u-heading-h2" id="experience_title" data-food><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M12 12h.01"></path> <path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path> <path d="M22 13a18.15 18.15 0 0 1-20 0"></path> <rect height="14" rx="2" width="20" x="2" y="6"></rect></svg>Experience</h2><ul class="job_list u-list-unstyled" role="list"><li class="job_item"><div class="job_who" data-food><b class="job_company">Flowmania</b><span class="job_date">Present</span></div><div class="job_content"><h3 class="job_role" data-food>Co-founder</h3><p class="job_text" data-food>Lead web development for clients and set development standards.</p></div></li><li class="job_item"><div class="job_who" data-food><b class="job_company">Tinyflow</b><span class="job_date">May 2024 to present</span></div><div class="job_content"><h3 class="job_role" data-food>Lead Webflow Developer</h3><p class="job_text" data-food>Lead key client projects from build to launch, including client communication, SEO and QA.</p><ul class="job_points"><li class="job_point" data-food>Lead and manage a team while going deeper into advanced Webflow and technical and on-page SEO.</li><li class="job_point" data-food>Helped Tinyflow earn its Webflow Partner certification.</li><li class="job_point" data-food>Built an in-house modular CSS starter framework that all client Webflow projects are built on.</li><li class="job_point" data-food>Built a custom CMS update automation where no Webflow REST API covered the need, after studying how Webflow works internally.</li><li class="job_point" data-food>Took on advanced GSAP animation work for a partner agency whose developers couldn’t handle it.</li><li class="job_point" data-food>Migrated several Webflow sites to Astro and Next.js with Sanity, customizing Sanity so marketing teams can edit as easily as in Webflow.</li><li class="job_point" data-food>Learned Vue and Nuxt to build a client site, with a Python toolkit that turns their Google Sheet blog data into Markdown.</li><li class="job_point" data-food>Built a version of the Stan (All-in-One Creator Store) homepage in Vue.</li><li class="job_point" data-food>Learned to build Webflow apps and Chrome extensions that speed up Webflow development.</li></ul></div></li><li class="job_item"><div class="job_who" data-food><b class="job_company">Success Mind Institute</b><span class="job_date">Jul 2023 to Mar 2024</span></div><div class="job_content"><h3 class="job_role" data-food>Web Development Instructor</h3><p class="job_text" data-food>Taught HTML, CSS, JavaScript and Figma-to-web to groups of 20 to 30.</p><ul class="job_points"><li class="job_point" data-food>Created YouTube videos for the institute that explain web development concepts.</li><li class="job_point" data-food>Drew on earlier classroom teaching to teach 20 to 30 students online.</li></ul></div></li><li class="job_item"><div class="job_who" data-food><b class="job_company">SoClose Dhaka</b><span class="job_date">Nov 2021 to Mar 2024</span></div><div class="job_content"><h3 class="job_role" data-food>Frontend Web Developer</h3><p class="job_text" data-food>Built interfaces for web apps and integrated them with Laravel back ends.</p><ul class="job_points"><li class="job_point" data-food>Was the only front-end developer, working with a senior and an intern Laravel developer.</li><li class="job_point" data-food>Learned Laravel and PHP, basic SQL, XAMPP, Ajax, advanced jQuery and jQuery plugins.</li><li class="job_point" data-food>Replaced a slow, data-heavy Bootstrap accordion with a custom jQuery and CSS component.</li><li class="job_point" data-food>Designed the UI/UX for the company’s e-commerce site from competitor research, then built it with the MERN stack after a course at Creative IT Institute.</li><li class="job_point" data-food>Picked up Redux, Zustand, Zod and React Hook Form along the way.</li><li class="job_point" data-food>Built an advanced CRM front end with Leaflet and Google Maps APIs and option-based chatbot building.</li><li class="job_point" data-food>Helped our Flutter developer build mobile UI.</li></ul></div></li><li class="job_item"><div class="job_who" data-food><b class="job_company">Fiverr</b><span class="job_date">Sep 2019 to Mar 2024</span></div><div class="job_content"><h3 class="job_role" data-food>Freelance Frontend Developer</h3><p class="job_text" data-food>Level One Seller with a 5-star rating.</p><ul class="job_points"><li class="job_point" data-food>Learned clear client communication, meeting deadlines and running several projects on my own.</li><li class="job_point" data-food>Learned Svelte for a client project and delivered it.</li><li class="job_point" data-food>Built responsive email signatures that work across popular email providers.</li></ul></div></li><li class="job_item"><div class="job_who" data-food><b class="job_company">Themefisher</b><span class="job_date">Jun to Oct 2019</span></div><div class="job_content"><h3 class="job_role" data-food>Web Developer Intern</h3><p class="job_text" data-food>HTML, CSS, JavaScript and responsive development.</p><ul class="job_points"><li class="job_point" data-food>Learned semantic layout and efficient CSS class naming.</li><li class="job_point" data-food>Picked up a workflow toolkit including Git, Gulp and Webpack.</li></ul></div></li></ul>
-</div>
-</section>
-<section class="section-reviews u-spacing-inline" id="reviews" aria-labelledby="reviews_title">
-<div class="container section_layout u-spacing-block">
-<h2 class="reviews_title u-heading-h2" id="reviews_title" data-food><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"></path></svg>Client reviews</h2>
-<p class="reviews_intro" data-food>From <a class="reviews_link" href="https://www.fiverr.com/developer_zahid" target="_blank" rel="['noopener']" data-food>my Fiverr profile<svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24"><path d="M7 7h10v10"></path> <path d="M7 17 17 7"></path></svg></a></p>
-<ul class="review_list u-list-unstyled" role="list"><li class="review_item" data-food><div class="review_who"><b class="review_name">Connor Gibson</b><span class="review_place">United Kingdom</span></div><div class="review_content"><div class="review_stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg></div><blockquote class="review_quote">Absolutely phenomenal service from Zahid, he went truly above and beyond. The attention to detail was second to none. For cost, quality and time - this is definitely one of (if not the) best developer on Fiverr. Absolutely wonderful service. Great job.</blockquote></div></li><li class="review_item" data-food><div class="review_who"><b class="review_name">JoshJWGM</b><span class="review_place">United States</span></div><div class="review_content"><div class="review_stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg></div><blockquote class="review_quote">Zahid did a tremendous job on our project. Excellent communication and attention to detail. From beginning to end, he was highly professional and responsive. We are already in communication so that we can work on many other projects together.</blockquote></div></li><li class="review_item" data-food><div class="review_who"><b class="review_name">humzacj</b><span class="review_place">United Kingdom</span></div><div class="review_content"><div class="review_stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg></div><blockquote class="review_quote">Completed in less than 8 hours, easy communication and high quality final product. best person i have ever worked with and will definitely be working with again.</blockquote></div></li><li class="review_item" data-food><div class="review_who"><b class="review_name">jane16</b><span class="review_place">United States</span></div><div class="review_content"><div class="review_stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg></div><blockquote class="review_quote">This has been my best experience on Fiverr. He is great at communicating and helping you get what you want.</blockquote></div></li><li class="review_item" data-food><div class="review_who"><b class="review_name">Connor Gibson</b><span class="review_place">United Kingdom</span></div><div class="review_content"><div class="review_stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg></div><blockquote class="review_quote">Zahid is so incredibly talented. The work blows me away every time, honestly it's such great quality. 5/5.</blockquote></div></li><li class="review_item" data-food><div class="review_who"><b class="review_name">humzacj</b><span class="review_place">United Kingdom</span></div><div class="review_content"><div class="review_stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg></div><blockquote class="review_quote">Worked with Zahid before and will definitely be working with him in my future endeavours. He goes above and beyond and makes any changes almost immediately.</blockquote></div></li><li class="review_item" data-food><div class="review_who"><b class="review_name">jane16</b><span class="review_place">United States</span></div><div class="review_content"><div class="review_stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg></div><blockquote class="review_quote">Zahid is easy to work with and a professional developer. Highly recommend his work.</blockquote></div></li><li class="review_item" data-food><div class="review_who"><b class="review_name">JoshJWGM</b><span class="review_place">United States</span></div><div class="review_content"><div class="review_stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg></div><blockquote class="review_quote">Great job as usual. Will continue to use zahid for our front end work!</blockquote></div></li><li class="review_item" data-food><div class="review_who"><b class="review_name">JoshJWGM</b><span class="review_place">United States</span></div><div class="review_content"><div class="review_stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg></div><blockquote class="review_quote">Good clean code! Will continue to work with this seller.</blockquote></div></li><li class="review_item" data-food><div class="review_who"><b class="review_name">JoshJWGM</b><span class="review_place">United States</span></div><div class="review_content"><div class="review_stars" role="img" aria-label="5 out of 5 stars"><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z"></path></svg></div><blockquote class="review_quote">Great job and very detailed!</blockquote></div></li></ul>
-</div>
-</section>
-<section class="section-skills u-spacing-inline" id="skills" aria-labelledby="skills_title">
-<div class="container section_layout u-spacing-block">
-<h2 class="skills_title u-heading-h2" id="skills_title" data-food><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"></path></svg>Skills</h2>
-<div class="skills_group"><h3 class="skills_name" data-food>Webflow</h3><ul class="skills_list u-list-unstyled" role="list"><li class="skills_tag" data-food>CMS</li><li class="skills_tag" data-food>API</li><li class="skills_tag" data-food>Cloud</li><li class="skills_tag" data-food>Localization</li><li class="skills_tag" data-food>MCP</li><li class="skills_tag" data-food>WebMCP</li><li class="skills_tag" data-food>automation</li><li class="skills_tag" data-food>app development</li><li class="skills_tag" data-food>Finsweet Attributes</li><li class="skills_tag" data-food>Client-First</li><li class="skills_tag" data-food>Lumos</li><li class="skills_tag" data-food>Mast</li><li class="skills_tag" data-food>Saddle</li><li class="skills_tag" data-food>Flowkit</li><li class="skills_tag" data-food>Relume</li><li class="skills_tag" data-food>Advanced CMS</li><li class="skills_tag" data-food>Optimize</li><li class="skills_tag" data-food>Webflow Chrome extensions</li><li class="skills_tag" data-food>Custom code</li><li class="skills_tag" data-food>Modular CSS frameworks</li></ul></div>
-<div class="skills_group"><h3 class="skills_name" data-food>Code</h3><ul class="skills_list u-list-unstyled" role="list"><li class="skills_tag" data-food>HTML</li><li class="skills_tag" data-food>CSS</li><li class="skills_tag" data-food>SCSS</li><li class="skills_tag" data-food>JavaScript</li><li class="skills_tag" data-food>jQuery</li><li class="skills_tag" data-food>React</li><li class="skills_tag" data-food>Next.js</li><li class="skills_tag" data-food>Vue</li><li class="skills_tag" data-food>Nuxt</li><li class="skills_tag" data-food>Astro</li><li class="skills_tag" data-food>Svelte</li><li class="skills_tag" data-food>Tailwind</li><li class="skills_tag" data-food>Bootstrap</li><li class="skills_tag" data-food>shadcn/ui</li><li class="skills_tag" data-food>HTML email signatures</li><li class="skills_tag" data-food>Redux</li><li class="skills_tag" data-food>Zustand</li><li class="skills_tag" data-food>Zod</li><li class="skills_tag" data-food>React Hook Form</li><li class="skills_tag" data-food>Ajax</li><li class="skills_tag" data-food>jQuery plugins</li><li class="skills_tag" data-food>BEM</li><li class="skills_tag" data-food>Figma to web</li></ul></div>
-<div class="skills_group"><h3 class="skills_name" data-food>Motion</h3><ul class="skills_list u-list-unstyled" role="list"><li class="skills_tag" data-food>GSAP</li><li class="skills_tag" data-food>Anime.js</li><li class="skills_tag" data-food>Three.js</li><li class="skills_tag" data-food>WebGL</li><li class="skills_tag" data-food>CSS animations</li><li class="skills_tag" data-food>Framer Motion</li><li class="skills_tag" data-food>Lottie</li><li class="skills_tag" data-food>Spline</li><li class="skills_tag" data-food>Rive</li></ul></div>
-<div class="skills_group"><h3 class="skills_name" data-food>Quality</h3><ul class="skills_list u-list-unstyled" role="list"><li class="skills_tag" data-food>Semantic markup</li><li class="skills_tag" data-food>accessibility</li><li class="skills_tag" data-food>schema markup</li><li class="skills_tag" data-food>technical and on-page SEO</li><li class="skills_tag" data-food>performance</li><li class="skills_tag" data-food>cross-browser testing</li><li class="skills_tag" data-food>Google Analytics</li></ul></div>
-<div class="skills_group"><h3 class="skills_name" data-food>Integrations</h3><ul class="skills_list u-list-unstyled" role="list"><li class="skills_tag" data-food>REST APIs</li><li class="skills_tag" data-food>webhooks</li><li class="skills_tag" data-food>Cloudflare Workers</li><li class="skills_tag" data-food>n8n</li><li class="skills_tag" data-food>Zapier</li><li class="skills_tag" data-food>Make</li><li class="skills_tag" data-food>HubSpot</li><li class="skills_tag" data-food>Airtable</li><li class="skills_tag" data-food>Memberstack</li><li class="skills_tag" data-food>Git</li><li class="skills_tag" data-food>Gulp</li><li class="skills_tag" data-food>Claude Code</li><li class="skills_tag" data-food>Leaflet</li><li class="skills_tag" data-food>Google Maps API</li><li class="skills_tag" data-food>Chatbot building</li><li class="skills_tag" data-food>Webpack</li><li class="skills_tag" data-food>Chrome extensions</li></ul></div>
-<div class="skills_group"><h3 class="skills_name" data-food>Back end and data</h3><ul class="skills_list u-list-unstyled" role="list"><li class="skills_tag" data-food>Node.js</li><li class="skills_tag" data-food>Express</li><li class="skills_tag" data-food>MongoDB</li><li class="skills_tag" data-food>MERN stack</li><li class="skills_tag" data-food>PHP</li><li class="skills_tag" data-food>Laravel</li><li class="skills_tag" data-food>SQL</li><li class="skills_tag" data-food>XAMPP</li><li class="skills_tag" data-food>Python</li></ul></div>
-<div class="skills_group"><h3 class="skills_name" data-food>CMS and migration</h3><ul class="skills_list u-list-unstyled" role="list"><li class="skills_tag" data-food>Sanity</li><li class="skills_tag" data-food>Webflow to Astro</li><li class="skills_tag" data-food>Webflow to Next.js</li><li class="skills_tag" data-food>Markdown pipelines</li></ul></div>
-<div class="skills_group"><h3 class="skills_name" data-food>Design and teamwork</h3><ul class="skills_list u-list-unstyled" role="list"><li class="skills_tag" data-food>UI/UX design</li><li class="skills_tag" data-food>Team leadership</li><li class="skills_tag" data-food>Client communication</li><li class="skills_tag" data-food>Project management</li><li class="skills_tag" data-food>Teaching</li><li class="skills_tag" data-food>YouTube content creation</li></ul></div>
 
-</div>
-</section>
-<section class="section-certifications u-spacing-inline" id="certifications" aria-labelledby="certifications_title">
-<div class="container section_layout u-spacing-block">
-<h2 class="certifications_title u-heading-h2" id="certifications_title" data-food><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526"></path> <circle cx="12" cy="8" r="6"></circle></svg>Certifications</h2><ul class="cert_list u-list-unstyled" role="list"><li class="cert_item"><a class="cert_link button" href="https://developer-zahid.github.io/Webflow-Certificates/Merged-Webflow-Partner-Certificate.pdf" target="_blank" rel="['noopener']" data-food>Partner<svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M7 7h10v10"></path> <path d="M7 17 17 7"></path></svg></a></li><li class="cert_item"><a class="cert_link button" href="https://developer-zahid.github.io/Webflow-Certificates/Merged-Webflow-Layouts-Level-2-Certificate.pdf" target="_blank" rel="['noopener']" data-food>Layouts Level 2<svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M7 7h10v10"></path> <path d="M7 17 17 7"></path></svg></a></li><li class="cert_item"><a class="cert_link button" href="https://developer-zahid.github.io/Webflow-Certificates/Merged-Webflow-Layouts-Level-1-Certificate.pdf" target="_blank" rel="['noopener']" data-food>Layouts Level 1<svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M7 7h10v10"></path> <path d="M7 17 17 7"></path></svg></a></li><li class="cert_item"><a class="cert_link button" href="https://developer-zahid.github.io/Webflow-Certificates/Merged-Webflow-CMS-Certificate.pdf" target="_blank" rel="['noopener']" data-food>CMS<svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M7 7h10v10"></path> <path d="M7 17 17 7"></path></svg></a></li><li class="cert_item"><a class="cert_link button" href="https://developer-zahid.github.io/Webflow-Certificates/Merged-Webflow-101-Certificate.pdf" target="_blank" rel="['noopener']" data-food>Webflow 101<svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M7 7h10v10"></path> <path d="M7 17 17 7"></path></svg></a></li></ul>
-</div>
-</section>
-</main>
-<footer class="footer_component"><div class="container"><div class="footer_layout"><span class="footer_text">© 2026 Zahid Hasan Munna</span><button type="button" class="footer_button button" id="play"><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><line x1="6" x2="10" y1="11" y2="11"></line> <line x1="8" x2="8" y1="9" y2="13"></line> <line x1="15" x2="15.01" y1="12" y2="12"></line> <line x1="18" x2="18.01" y1="10" y2="10"></line> <path d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59l-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258q-.01-.075-.017-.151A4 4 0 0 0 17.32 5"></path></svg>Play Snake</button></div></div></footer>
-</div>
-<script type="module">
-const items=[
-  {
-    category: "Websites",
-    title: "Flowmania",
-    description: "Website project",
-    url: "https://flowmania.agency/"
-  },
-  {
-    category: "Websites",
-    title: "Workstreet",
-    description: "Website project",
-    url: "https://www.workstreet.com/"
-  },
-  {
-    category: "Websites",
-    title: "Fourthwall",
-    description: "Website project",
-    url: "https://fourthwall.com/"
-  },
-  {
-    category: "Websites",
-    title: "Tinyflow",
-    description: "Website project",
-    url: "https://www.tinyflow.agency/"
-  },
-  {
-    category: "Websites",
-    title: "Nasdaily",
-    description: "Website project",
-    url: "https://nasdaily.com/"
-  },
-  {
-    category: "Websites",
-    title: "Usarion",
-    description: "Design and build agency for SaaS and AI teams",
-    url: "https://www.usarion.com/"
-  },
-  {
-    category: "Websites",
-    title: "Filllo",
-    description: "Digital design agency",
-    url: "https://filllo.com/"
-  },
-  {
-    category: "Websites",
-    title: "Full Court",
-    description: "Ecommerce helpdesk",
-    url: "https://full-court-new.webflow.io/"
-  },
-  {
-    category: "Websites",
-    title: "Leading Cards",
-    description: "Virtual cards for advertisers",
-    url: "https://www.leadingcards.com/"
-  },
-  {
-    category: "Tools",
-    title: "HTML to Webflow Converter",
-    description: "Turns HTML and CSS into Webflow elements",
-    url: "https://html-to-webflow-converter.netlify.app/"
-  },
-  {
-    category: "Tools",
-    title: "Meta Head Tag Builder",
-    description: "Generates SEO and social tags",
-    url: "https://developer-zahid.github.io/Meta-Head-Builder/"
-  },
-  {
-    category: "Tools",
-    title: "Fluid Typography Generator",
-    description: "Creates fluid CSS type sizes",
-    url: "https://developer-zahid.github.io/Fluid-Typography-Generator/"
-  },
-  {
-    category: "Tools",
-    title: "CSS nth-child Generator",
-    description: "Builds selectors for repeating sequences",
-    url: "https://developer-zahid.github.io/css-nth-child-generator/"
-  },
-  {
-    category: "Tools",
-    title: "CSS Aspect Ratio Calculator",
-    description: "Calculates ratios and outputs CSS",
-    url: "https://developer-zahid.github.io/css-aspect-ratio-calculator/"
-  },
-  {
-    category: "Tools",
-    title: "Brand Previewer",
-    description: "Previews brand assets across platforms",
-    url: "https://developer-zahid.github.io/BrandPreview/"
-  },
-  {
-    category: "Tools",
-    title: "Stripe Mask Reveal Generator",
-    description: "Creates image reveal animations",
-    url: "https://developer-zahid.github.io/Stripe-Mask-Reveal-Generator/"
-  },
-  {
-    category: "Extensions",
-    title: "Breakpoint Remover",
-    description: "Removes extra breakpoints in Webflow",
-    url: "https://chromewebstore.google.com/detail/jgbhmadhjoliblokbgjohbddkmjfhcoi"
-  },
-  {
-    category: "Extensions",
-    title: "Attribute Class Enhancer",
-    description: "Speeds up attribute and class work",
-    url: "https://chromewebstore.google.com/detail/imkdnfefmnlmjokgnnlikaehpfdpeejd"
-  },
-  {
-    category: "Extensions",
-    title: "Video Information Extractor",
-    description: "Pulls video details for Webflow projects",
-    url: "https://chromewebstore.google.com/detail/khkagiaafciefiminfjcohefpeimfdkf"
-  },
-  {
-    category: "Experiments",
-    title: "GSAP Split and Scramble",
-    description: "Text effect",
-    url: "https://developer-zahid.github.io/GSAP-Split-and-Scramble-Text-Effect/"
-  },
-  {
-    category: "Experiments",
-    title: "CSS macOS Dock",
-    description: "Hover effect in CSS",
-    url: "https://developer-zahid.github.io/CSS-MacOS-Dock-Hover/"
-  },
-  {
-    category: "Experiments",
-    title: "CSS Impossible Carousel",
-    description: "Carousel built with CSS",
-    url: "https://css-impossible-carousel.netlify.app/"
-  },
-  {
-    category: "Websites",
-    title: "Don't Die Summit (clone)",
-    description: "Webflow recreation",
-    url: "https://dont-die-summit-clone.webflow.io/"
-  },
-  {
-    category: "Websites",
-    title: "Classica (Dribbble clone)",
-    description: "Webflow recreation",
-    url: "https://classica-dribbble-clone.webflow.io/"
-  },
-  {
-    category: "Tools",
-    title: "Code Minifier & Obfuscator",
-    description: "Minifies and obfuscates HTML, CSS and JavaScript",
-    url: "https://developer-zahid.github.io/Code-Minify-and-Obfuscator/"
-  },
-  {
-    category: "Landing pages",
-    title: "Fabby She",
-    description: "Website or landing page",
-    url: "https://fabby-she.netlify.app/"
-  },
-  {
-    category: "Landing pages",
-    title: "A2 Exterminators",
-    description: "Website or landing page",
-    url: "https://developer-zahid.github.io/A2-Exterminators/"
-  },
-  {
-    category: "Landing pages",
-    title: "Greenville Outdoor Living",
-    description: "Website or landing page",
-    url: "https://developer-zahid.github.io/Greenville-Outdoor-Living/"
-  },
-  {
-    category: "Landing pages",
-    title: "Hop Business",
-    description: "Website or landing page",
-    url: "https://developer-zahid.github.io/Hop-Business-Landing-Page/"
-  },
-  {
-    category: "Landing pages",
-    title: "Kacper XP",
-    description: "Website or landing page",
-    url: "https://kacper-xp-website.netlify.app/"
-  },
-  {
-    category: "Landing pages",
-    title: "TR Telecoms",
-    description: "Website or landing page",
-    url: "https://tr-telecoms-website.netlify.app/"
-  },
-  {
-    category: "Landing pages",
-    title: "CryptoKitties (clone)",
-    description: "Website or landing page",
-    url: "https://cryptokitties-clone.netlify.app/"
-  },
-  {
-    category: "Landing pages",
-    title: "Clickdown",
-    description: "Website or landing page",
-    url: "https://clickdown.netlify.app/"
-  },
-  {
-    category: "Landing pages",
-    title: "SDOC",
-    description: "Website or landing page",
-    url: "https://sdoc-dev-z.netlify.app/"
-  },
-  {
-    category: "Landing pages",
-    title: "Source Raffles",
-    description: "Website or landing page",
-    url: "https://source-raffles-dev-z.netlify.app/"
-  },
-  {
-    category: "Landing pages",
-    title: "Valcartier",
-    description: "Website or landing page",
-    url: "https://valcartier.netlify.app/"
-  },
-  {
-    category: "Landing pages",
-    title: "Pure Living",
-    description: "Website or landing page",
-    url: "https://developer-zahid.github.io/Pure-living/"
-  },
-  {
-    category: "Landing pages",
-    title: "Influencer (animated)",
-    description: "Website or landing page",
-    url: "https://influencer-animated-dev-z.netlify.app/"
-  },
-  {
-    category: "Landing pages",
-    title: "Kaff Coffee Webshop",
-    description: "Website or landing page",
-    url: "https://kaff-coffee-webshop.netlify.app/"
-  },
-  {
-    category: "Landing pages",
-    title: "Ourformation",
-    description: "Website or landing page",
-    url: "https://ourformation.netlify.app/"
-  },
-  {
-    category: "Landing pages",
-    title: "Business Landing",
-    description: "Website or landing page",
-    url: "https://business-landing-dev-z.netlify.app/"
-  },
-  {
-    category: "Landing pages",
-    title: "DGTALSPACE",
-    description: "Website or landing page",
-    url: "https://dgtalspace-landing-page.netlify.app/"
-  },
-  {
-    category: "Landing pages",
-    title: "EEE",
-    description: "Website or landing page",
-    url: "https://eee-dev-z.netlify.app/"
-  },
-  {
-    category: "Landing pages",
-    title: "App Name",
-    description: "Website or landing page",
-    url: "https://app-name-dev-z.netlify.app/"
-  },
-  {
-    category: "Landing pages",
-    title: "Kids Play Ground",
-    description: "Website or landing page",
-    url: "https://kids-play-ground.netlify.app/"
-  },
-  {
-    category: "Landing pages",
-    title: "6ixGuns",
-    description: "Website or landing page",
-    url: "https://6ixguns-dev-z.netlify.app/"
-  },
-  {
-    category: "Landing pages",
-    title: "Small Event Website",
-    description: "Website or landing page",
-    url: "https://small-event-website.netlify.app/"
-  },
-  {
-    category: "Landing pages",
-    title: "Clothy (clone)",
-    description: "Website or landing page",
-    url: "https://clothy-clone.netlify.app/"
-  },
-  {
-    category: "Landing pages",
-    title: "Blvck Tumbler",
-    description: "Website or landing page",
-    url: "https://blvck-tumbler-dev-z.netlify.app/"
-  },
-  {
-    category: "Landing pages",
-    title: "ABC Landing",
-    description: "Website or landing page",
-    url: "https://developer-zahid.github.io/ABC-landing/"
-  },
-  {
-    category: "Landing pages",
-    title: "Pharm Web Template",
-    description: "Website or landing page",
-    url: "https://pharm-web-template.netlify.app/"
-  },
-  {
-    category: "Landing pages",
-    title: "Engineering Consultancy",
-    description: "Website or landing page",
-    url: "https://engineering-consultancy.netlify.app/"
-  },
-  {
-    category: "Landing pages",
-    title: "Novecology Design",
-    description: "Website or landing page",
-    url: "https://new-novecology-design.netlify.app/"
-  },
-  {
-    category: "Landing pages",
-    title: "Renovation",
-    description: "Website or landing page",
-    url: "https://renovation-dev-z.netlify.app/"
-  },
-  {
-    category: "Landing pages",
-    title: "Eco Property",
-    description: "Website or landing page",
-    url: "https://eco-property-dev-z.netlify.app/"
-  },
-  {
-    category: "Landing pages",
-    title: "Car Repair",
-    description: "Website or landing page",
-    url: "https://car-repair-dev-z.netlify.app/"
-  },
-  {
-    category: "Landing pages",
-    title: "Vanguard Motors",
-    description: "Website or landing page",
-    url: "https://vanguard-motors-dev-z.netlify.app/"
-  },
-  {
-    category: "Landing pages",
-    title: "Portfolio (LEDP)",
-    description: "Website or landing page",
-    url: "https://portfolio-ledp-project.netlify.app/"
-  },
-  {
-    category: "Landing pages",
-    title: "Kerstfesst",
-    description: "Website or landing page",
-    url: "https://kerstfesst-dev-z.netlify.app/"
-  },
-  {
-    category: "Landing pages",
-    title: "Coming Soon Page",
-    description: "Website or landing page",
-    url: "https://common-coming-soon-page.netlify.app/"
-  },
-  {
-    category: "Landing pages",
-    title: "Error Page Template",
-    description: "Website or landing page",
-    url: "https://common-error-page.netlify.app/"
-  },
-  {
-    category: "Experiments",
-    title: "GSAP Motion Intro",
-    description: "Animation or UI experiment",
-    url: "https://gsap-motion-intro.netlify.app/"
-  },
-  {
-    category: "Experiments",
-    title: "Fruity Hero Slider",
-    description: "Animation or UI experiment",
-    url: "https://fruity-hero-slider.netlify.app/"
-  },
-  {
-    category: "Experiments",
-    title: "jQuery Stacking Card Slider",
-    description: "Animation or UI experiment",
-    url: "https://developer-zahid.github.io/JQuery-Stacking-Card-Slider/"
-  },
-  {
-    category: "Experiments",
-    title: "Chatbase Features Slider (clone)",
-    description: "Animation or UI experiment",
-    url: "https://developer-zahid.github.io/Chatbase-Features-Slider-Clone/"
-  },
-  {
-    category: "Experiments",
-    title: "V7 Labs Team Slider (clone)",
-    description: "Animation or UI experiment",
-    url: "https://developer-zahid.github.io/V7-Labs-Team-Slider-Clone/"
-  },
-  {
-    category: "Experiments",
-    title: "Clipy & Splity Slider",
-    description: "Animation or UI experiment",
-    url: "https://developer-zahid.github.io/Clipy-and-Splity-Slider/"
-  },
-  {
-    category: "Experiments",
-    title: "Filter Sliders",
-    description: "Animation or UI experiment",
-    url: "https://developer-zahid.github.io/Filter-Sliders/"
-  },
-  {
-    category: "Experiments",
-    title: "Timeline Animation",
-    description: "Animation or UI experiment",
-    url: "https://timeline-animation-dev-z.netlify.app/"
-  },
-  {
-    category: "Experiments",
-    title: "Huly Gradient Glow Border",
-    description: "Animation or UI experiment",
-    url: "https://developer-zahid.github.io/Huly-Animated-Gradient-Glow-Border/"
-  },
-  {
-    category: "Experiments",
-    title: "CSS View Transitions",
-    description: "Animation or UI experiment",
-    url: "https://developer-zahid.github.io/CSS-View-Transitions-Effect/"
-  },
-  {
-    category: "Experiments",
-    title: "Intersection Observer",
-    description: "Animation or UI experiment",
-    url: "https://intersection-observer-dev-z.netlify.app/"
-  },
-  {
-    category: "Experiments",
-    title: "Vanilla Typed.js",
-    description: "Animation or UI experiment",
-    url: "https://vanilla-typed-js.netlify.app/"
-  },
-  {
-    category: "Experiments",
-    title: "CSS Magic Camera",
-    description: "Animation or UI experiment",
-    url: "https://css-magic-camera-dev-z.netlify.app/"
-  },
-  {
-    category: "Experiments",
-    title: "CSS Helicopter",
-    description: "Animation or UI experiment",
-    url: "https://css-helicopter.netlify.app/"
-  },
-  {
-    category: "Experiments",
-    title: "CSS Theme Toggler",
-    description: "Animation or UI experiment",
-    url: "https://css-theme-toggler.netlify.app/"
-  },
-  {
-    category: "Experiments",
-    title: "CSS-Only Skeleton Sprite Game",
-    description: "Animation or UI experiment",
-    url: "https://developer-zahid.github.io/CSS-Only-Skeleton-Sprite-Sheets-Game/"
-  },
-  {
-    category: "Experiments",
-    title: "Number Guess Game",
-    description: "Animation or UI experiment",
-    url: "https://number-guess-game-dev-z.netlify.app/"
-  },
-  {
-    category: "Experiments",
-    title: "Typewriter Effect (plugin)",
-    description: "Animation or UI experiment",
-    url: "https://github.com/Developer-Zahid/TypewriterEffect"
-  },
-  {
-    category: "Experiments",
-    title: "CSS only Animated CTA Button",
-    description: "Animation or UI experiment",
-    url: "https://codepen.io/DeveloperZahid/full/ogjoXPa"
-  },
-  {
-    category: "Experiments",
-    title: "Ribbon Infographic Animation using GSAP",
-    description: "Animation or UI experiment",
-    url: "https://codepen.io/DeveloperZahid/full/raOzJQK"
-  }
-];
-const list=document.getElementById("work"),bar=document.getElementById("filters");
-list.innerHTML=items.map(({category:c,title:n,description:t,url:u})=>`<li class="work_item" data-c="${c}"><a class="work_link" href="${u}" target="_blank" rel="noopener"><div class="work_cover" data-food>${n}<img class="work_img" src="https://s0.wp.com/mshots/v1/${encodeURIComponent(u)}?w=640&h=400" alt="" width="640" height="400" loading="lazy"></div><b class="work_title" data-food>${n} <svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M7 7h10v10"></path> <path d="M7 17 17 7"></path></svg></b><span class="work_text" data-food>${t}</span></a></li>`).join("");
-list.addEventListener("error",e=>e.target.remove(),true);
-["All","Websites","Landing pages","Tools","Extensions","Experiments"].forEach((c,i)=>{
-const l=document.createElement("label");l.className="tabs_option";
-l.innerHTML=`<input class="tabs_input" type="radio" name="filter" value="${c}"${i?"":" checked"}><span class="tabs_label" data-food>${c}</span>`;
-bar.append(l)});
-bar.addEventListener("change",e=>{const c=e.target.value;[...list.children].forEach(l=>l.hidden=c!=="All"&&l.dataset.c!==c)});
-;
-(()=>{
-const btn=document.getElementById("play"),N=18;
-let cv,x,hud,W,H,COLS,ROWS,snake,dir,next,grow,score,time,running,over,eaten=[],timer,clock;
-const D={ArrowUp:[0,-1],ArrowDown:[0,1],ArrowLeft:[-1,0],ArrowRight:[1,0],w:[0,-1],s:[0,1],a:[-1,0],d:[1,0]};
-const css=v=>getComputedStyle(document.documentElement).getPropertyValue(v);
-const SEL="[data-food]",play=on=>["body",".navbar_component",".navbar_menu"].forEach(q=>document.querySelector(q).classList.toggle("cc-playing",on));
-const level=()=>1+(score/5|0),delay=()=>Math.max(60,160-level()*10);
-const food=()=>[...document.querySelectorAll(SEL)].filter(e=>e.style.visibility!=="hidden").map(e=>[e,e.getBoundingClientRect()]).filter(([,b])=>b.width&&b.bottom>0&&b.top<ROWS*N&&b.left<COLS*N&&b.right>0);
-function stats(msg){
- const t=new Date(time*1000).toISOString().slice(11,19);
- hud.querySelector(".game_stats").innerHTML=[["Speed",Math.round(1000/delay())],["Level",level()],["Score",score],["Time",t]].map(([k,v])=>`<div class="game_stat"><span class="game_label">${k}</span><b class="game_value">${v}</b></div>`).join("");
- if(msg!==undefined)hud.querySelector("output").textContent=msg;
-}
-function end(win){
- running=false;over=true;clearTimeout(timer);
- const m=document.createElement("div");m.className="game_end";m.setAttribute("role","alert");
- m.innerHTML=(win?"<b>You win!</b><p>Catch a heart from Zahid</p>":"<b>Game over</b><p>It happens :( Let’s try again?</p>")+'<button type="button" class="button">Exit</button>';
- m.querySelector("button").addEventListener("click",()=>{stop();scrollTo({top:0,behavior:"instant"})});
- document.body.append(m);
- if(win){x.clearRect(0,0,W,H);x.fillStyle=css("--colors--accent");
-  ["0110110","1111111","1111111","0111110","0011100","0001000"].forEach((row,r)=>[...row].forEach((v,c)=>{if(+v)x.fillRect((COLS/2-3.5+c|0)*N+1,(ROWS/2-3+r|0)*N+1,N-3,N-3)}))}
-}
-function draw(){
- x.clearRect(0,0,W,H);x.fillStyle=css("--colors--text-primary");
- x.globalAlpha=.07;for(let r=0;r<ROWS;r++)for(let c=0;c<COLS;c++)x.fillRect(c*N+1,r*N+1,N-3,N-3);
- x.globalAlpha=1;snake.forEach(([c,r],i)=>{x.fillStyle=i?css("--colors--text-primary"):css("--colors--accent");x.fillRect(c*N+1,r*N+1,N-3,N-3)});
-}
-function step(){
- if(!running)return;
- dir=next;const h=[(snake[0][0]+dir[0]+COLS)%COLS,(snake[0][1]+dir[1]+ROWS)%ROWS];
- if(snake.slice(0,grow?snake.length:-1).some(p=>p[0]===h[0]&&p[1]===h[1])){stats("Press Reset to replay");end(false);return}
- snake.unshift(h);if(grow)grow--;else snake.pop();
- const cx=h[0]*N+N/2,cy=h[1]*N+N/2;
- const hit=food().find(([,b])=>cx>b.left-4&&cx<b.right+4&&cy>b.top-4&&cy<b.bottom+4);
- if(hit){const e=hit[0];e.style.visibility="hidden";eaten.push(e);grow++;score++;
-  const bar=e.closest(".tabs_list");if(bar&&[...bar.querySelectorAll(".tabs_label")].every(t=>t.style.visibility==="hidden")){bar.style.visibility="hidden";eaten.push(bar)}
-  stats("Ate: "+(e.textContent.trim().slice(0,28)||"project cover"));
-  if(!food().length){if(scrollY+innerHeight>=document.documentElement.scrollHeight-2){stats("You ate the whole site!");end(true);return}else scrollBy({top:ROWS*N*.85,behavior:"instant"})}}
- draw();timer=setTimeout(step,delay());
-}
-function toggle(){if(over)return;running=!running;clearTimeout(timer);stats(running?"":"Paused");if(running)timer=setTimeout(step,delay())}
-function restore(){eaten.forEach(e=>e.style.visibility="");eaten=[]}
-function reset(){
- clearTimeout(timer);document.querySelector(".game_end")?.remove();restore();scrollTo({top:0,behavior:"instant"});
- W=cv.width=innerWidth;H=cv.height=innerHeight;const side=W>767;
- COLS=Math.floor((W-(side?230:0))/N);ROWS=Math.floor((H-(side?0:192))/N);
- 
- snake=[[2,1],[1,1],[0,1]];dir=next=[1,0];grow=score=time=0;running=over=false;draw();stats("Press Start or an arrow key");
-}
-function turn(d){if(over)return;if(d[0]!==-dir[0]||d[1]!==-dir[1])next=d;if(!running)toggle()}
-function lit(e,on){const d=D[e.key]||D[e.key.toLowerCase()];if(d)hud.querySelector(`[data-k="${Object.keys(D).find(k=>D[k]+""===d+"")}"]`).classList.toggle("cc-on",on)}
-const release=e=>lit(e,false);
-function key(e){const d=D[e.key]||D[e.key.toLowerCase()];lit(e,true);
- if(e.key==="Escape")stop();else if(d)turn(d);else if(e.key===" ")toggle();else return;e.preventDefault()}
-function stop(){clearTimeout(timer);clearInterval(clock);restore();document.querySelector(".game_end")?.remove();document.querySelector(".page-wrapper").inert=false;play(false);cv.remove();hud.remove();removeEventListener("keydown",key);removeEventListener("keyup",release);removeEventListener("resize",reset);btn.focus()}
-btn.addEventListener("click",()=>{
- play(true);
- cv=document.createElement("canvas");cv.className="game_canvas";
- hud=document.createElement("aside");hud.className="game_panel";
- hud.innerHTML=`<div class="game_actions"><button type="button" class="game_control" data-a="toggle"><svg class="icon u-flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg> Start / Pause</button><button type="button" class="game_control" data-a="reset"><svg class="icon u-flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /> <path d="M3 3v5h5" /></svg> Reset</button><button type="button" class="game_control" data-a="stop"><svg class="icon u-flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></svg> Exit</button></div>
- <div class="game_pad">${["Up","Left","Down","Right"].map(n=>`<button type="button" class="game_key cc-${n.toLowerCase()}" data-k="Arrow${n}" aria-label="${n}">${{Up:'<svg class="icon u-flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6" /></svg>',Down:'<svg class="icon u-flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>',Left:'<svg class="icon u-flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg>',Right:'<svg class="icon u-flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>'}[n]}</button>`).join("")}</div>
- <output class="game_message" aria-live="polite"></output><div class="game_stats"></div>`;
- hud.addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;b.blur();b.dataset.k?turn(D[b.dataset.k]):({toggle,reset,stop})[b.dataset.a]()});
- document.body.append(cv,hud);getSelection().removeAllRanges();document.querySelector(".page-wrapper").inert=true;x=cv.getContext("2d");btn.blur();reset();
- clock=setInterval(()=>{if(running){time++;stats()}},1000);
- addEventListener("keydown",key);addEventListener("keyup",release);addEventListener("resize",reset);
-});
-})();
-</script>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Zahid Hasan Munna, Webflow developer</title>
+  <meta name="description"
+    content="Portfolio of Zahid Hasan Munna, front-end developer and Webflow specialist in Dhaka.">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --settings--viewport-min: 23.4375;
+      --settings--viewport-max: 90;
+      --settings--z-bar: 20;
+      --settings--z-canvas: 98;
+      --settings--z-panel: 99;
+      --settings--z-alert: 100;
+      --colors--background: #fff;
+      --colors--text-primary: #111;
+      --colors--text-secondary: #666;
+      --colors--border: #e6e6e6;
+      --colors--surface: #efefef;
+      --colors--accent: #2f55e0;
+      --font-family--primary: "OpenMono", ui-monospace, monospace;
+      --font-sizes--text-sm: 0.8rem;
+      --font-sizes--text-regular: 0.95rem;
+      --font-sizes--text-meta: 0.85rem;
+      --font-sizes--text-footer: 0.9rem;
+      --font-sizes--role: 1rem;
+      --font-sizes--card-title: 1.1rem;
+      --font-sizes--card-cover: 1.2rem;
+      --font-sizes--nav-mobile: 0.6rem;
+      --font-sizes--heading-h2: 1.3rem;
+      --font-sizes--heading-h1: 2rem;
+      --sizes--space-2xs: 0.25rem;
+      --sizes--space-xs: 0.5rem;
+      --sizes--space-sm: 1rem;
+      --sizes--space-md: 1.5rem;
+      --sizes--space-lg: 2.5rem;
+      --sizes--radius: 0.5rem;
+      --sizes--line: 0.0625rem;
+      --sizes--column: 14rem;
+      --sizes--measure: 42rem;
+      --sizes--card: 16rem;
+      --sizes--panel: 14.375rem;
+      --sizes--panel-mobile: 7.5rem;
+      --sizes--touch: 2.75rem;
+      --sizes--leading: 1.7;
+      --sizes--leading-intro: 1.9;
+      --sizes--leading-text: 1.8;
+      --sizes--gutter: 1.25rem;
+      --motion--duration-fast: 150ms;
+      --motion--ease: ease
+    }
+
+    @media (prefers-color-scheme:dark) {
+      :root {
+        --colors--background: #111;
+        --colors--text-primary: #ededed;
+        --colors--text-secondary: #999;
+        --colors--border: #2a2a2a;
+        --colors--surface: #222;
+        --colors--accent: #8fb0ff;
+      }
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0
+    }
+
+    @font-face {
+      font-family: 'OpenMono';
+      src: url('./assets/fonts/OpenMono/OpenMono-Regular-latin.woff2') format('woff2');
+      font-weight: 400;
+      font-stretch: 100%;
+      font-style: normal;
+      font-display: swap;
+      unicode-range: U+0000-017F, U+0192, U+0218-021B, U+02BB-02BC, U+02C6-02DD, U+0300-0304, U+0306-0308, U+030A-030C, U+0327-0328, U+2000-206F, U+20AC, U+2122, U+2190-2199, U+21B5, U+2212, U+221E, U+2248, U+2260-2265, U+2303-2318, U+232B, U+238B, U+23CE, U+2500-259F, U+25A0-25CF, U+26A0, U+2713-2717, U+276F, U+10C0DE
+    }
+
+    @font-face {
+      font-family: 'OpenMono';
+      src: url('./assets/fonts/OpenMono/OpenMono-Bold-latin.woff2') format('woff2');
+      font-weight: 700;
+      font-stretch: 100%;
+      font-style: normal;
+      font-display: swap;
+      unicode-range: U+0000-017F, U+0192, U+0218-021B, U+02BB-02BC, U+02C6-02DD, U+0300-0304, U+0306-0308, U+030A-030C, U+0327-0328, U+2000-206F, U+20AC, U+2122, U+2190-2199, U+21B5, U+2212, U+221E, U+2248, U+2260-2265, U+2303-2318, U+232B, U+238B, U+23CE, U+2500-259F, U+25A0-25CF, U+26A0, U+2713-2717, U+276F, U+10C0DE
+    }
+  </style>
+  <style>
+    .u-block {
+      display: block
+    }
+
+    .u-flex {
+      display: flex
+    }
+
+    .u-inline-flex {
+      display: inline-flex
+    }
+
+    .u-grid {
+      display: grid
+    }
+
+    .u-flex-wrap {
+      flex-wrap: wrap
+    }
+
+    .u-items-center {
+      align-items: center
+    }
+
+    .u-justify-between {
+      justify-content: space-between
+    }
+
+    .u-place-center {
+      place-items: center
+    }
+
+    .u-flex-shrink-0 {
+      flex-shrink: 0
+    }
+
+    .u-list-unstyled {
+      list-style: none
+    }
+
+    .u-spacing-block {
+      padding-block: var(--sizes--space-lg)
+    }
+
+    .u-spacing-inline {
+      padding-inline: var(--sizes--gutter)
+    }
+
+    .u-heading-h1 {
+      font-size: var(--font-sizes--heading-h1);
+      line-height: 1.1
+    }
+
+    .u-heading-h2 {
+      font-size: var(--font-sizes--heading-h2)
+    }
+  </style>
+  <style>
+    .page_body {
+      background: var(--colors--background);
+      color: var(--colors--text-primary);
+      font-family: var(--font-family--primary);
+      font-size: var(--font-sizes--text-regular);
+      line-height: var(--sizes--leading)
+    }
+
+    .container {
+      margin: 0 auto;
+      max-width: 952px
+    }
+
+    .section_layout {
+      border-top: var(--sizes--line) solid var(--colors--border)
+    }
+
+    .section-hero {
+      padding: var(--sizes--space-md) var(--sizes--gutter) 3rem
+    }
+
+    .icon {
+      width: 1.05em;
+      height: 1.05em;
+      vertical-align: -0.15em
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -999rem;
+      color: var(--colors--accent)
+    }
+
+    .skip-link:focus {
+      left: var(--sizes--space-sm);
+      top: var(--sizes--space-sm)
+    }
+
+    .navbar_component {
+      background: var(--colors--background)
+    }
+
+    .navbar_brand {
+      display: none;
+      font-weight: 700
+    }
+
+    .navbar_menu {
+      position: fixed;
+      inset: auto 0 0;
+      z-index: var(--settings--z-bar);
+      padding: var(--sizes--space-2xs) 0 env(safe-area-inset-bottom, 0rem);
+      border-top: var(--sizes--line) solid var(--colors--border);
+      background: var(--colors--background)
+    }
+
+    .navbar_item {
+      flex: 1 1 0
+    }
+
+    .navbar_link {
+      flex-direction: column;
+      gap: 0.2rem var(--sizes--space-xs);
+      min-height: var(--sizes--touch);
+      padding: 0.35rem 0;
+      font-size: var(--font-sizes--nav-mobile)
+    }
+
+    .navbar_icon.icon {
+      width: 1.25rem;
+      height: 1.25rem
+    }
+
+    :is(.navbar_link, .hero_social-link, .work_link) {
+      color: var(--colors--text-secondary);
+      text-decoration: none
+    }
+
+    :is(.hero_mail, .reviews_link) {
+      color: var(--colors--text-primary)
+    }
+
+    :is(.navbar_link, .hero_social-link, .hero_mail, .reviews_link, .work_link):is(:hover, :focus-visible) {
+      color: var(--colors--accent)
+    }
+
+    .hero_title {
+      margin: 4rem 0 var(--sizes--space-md);
+      letter-spacing: -0.02em
+    }
+
+    .hero_text {
+      max-width: 44rem;
+      color: var(--colors--text-secondary);
+      line-height: var(--sizes--leading-intro)
+    }
+
+    .hero_text.cc-contact {
+      margin-top: var(--sizes--gutter)
+    }
+
+    .hero_social {
+      gap: 1rem 1.75rem;
+      margin-top: 2rem
+    }
+
+    .hero_social-link {
+      gap: var(--sizes--space-xs);
+      padding: var(--sizes--space-2xs) 0
+    }
+
+    .button {
+      --_hover-color: var(--colors--accent);
+      min-height: var(--sizes--touch);
+      padding: var(--sizes--space-xs) var(--sizes--space-sm);
+      border: var(--sizes--line) solid var(--colors--border);
+      border-radius: var(--sizes--radius);
+      background: var(--colors--background);
+      color: var(--colors--text-primary);
+      font: inherit;
+      text-decoration: none;
+      cursor: pointer
+    }
+
+    .button:is(:hover, :focus-visible, :active) {
+      color: var(--_hover-color);
+      border-color: var(--colors--accent);
+      background: var(--colors--surface)
+    }
+
+    .hero_button {
+      gap: var(--sizes--space-sm);
+      margin-top: 2.25rem
+    }
+
+    .hero_button.button {
+      padding: 0.75rem var(--sizes--gutter);
+      border-color: var(--colors--text-primary);
+      background: var(--colors--text-primary);
+      color: var(--colors--background)
+    }
+
+    .hero_button.button:is(:hover, :focus-visible, :active) {
+      border-color: var(--colors--accent);
+      background: var(--colors--accent);
+      color: var(--colors--background)
+    }
+
+    .hero_button.button:focus-visible {
+      outline: 0.125rem solid var(--colors--accent);
+      outline-offset: 0.125rem
+    }
+
+    :is(.projects_title, .experience_title, .reviews_title, .skills_title, .certifications_title) {
+      gap: 0.65rem;
+      margin-bottom: var(--sizes--gutter)
+    }
+
+    .tabs_list {
+      max-width: 100%;
+      overflow-x: auto;
+      gap: var(--sizes--space-2xs);
+      margin-bottom: var(--sizes--space-md);
+      padding: 0.3rem;
+      border: var(--sizes--line) solid var(--colors--border);
+      border-radius: 0.625rem;
+      background: color-mix(in srgb, var(--colors--text-primary) 4%, var(--colors--background))
+    }
+
+    .tabs_option {
+      position: relative;
+      cursor: pointer
+    }
+
+    .tabs_input {
+      position: absolute;
+      opacity: 0
+    }
+
+    .tabs_label {
+      padding: 0.45rem 0.9rem;
+      border-radius: 0.375rem;
+      color: var(--colors--text-secondary);
+      font-size: var(--font-sizes--text-sm);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      white-space: nowrap
+    }
+
+    .tabs_input:checked+.tabs_label {
+      background: color-mix(in srgb, var(--colors--text-primary) 10%, var(--colors--background));
+      color: var(--colors--text-primary);
+      font-weight: 700
+    }
+
+    :is(.tabs_label:hover, .tabs_input:focus-visible+.tabs_label) {
+      color: var(--colors--accent)
+    }
+
+    .tabs_input:focus-visible+.tabs_label {
+      outline: 0.125rem solid var(--colors--accent)
+    }
+
+    .work_list {
+      grid-template-columns: repeat(auto-fill, minmax(var(--sizes--card), 1fr));
+      gap: 2rem var(--sizes--space-sm)
+    }
+
+    .work_item[hidden] {
+      display: none
+    }
+
+    .work_cover {
+      position: relative;
+      aspect-ratio: 16/10;
+      overflow: hidden;
+      margin-bottom: 0.75rem;
+      padding: var(--sizes--space-sm);
+      border: var(--sizes--line) solid var(--colors--border);
+      border-radius: var(--sizes--radius);
+      background: color-mix(in srgb, var(--colors--text-primary) 8%, var(--colors--background));
+      color: var(--colors--text-primary);
+      font-size: var(--font-sizes--card-cover);
+      font-weight: 700;
+      text-align: center
+    }
+
+    .work_img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top
+    }
+
+    .work_title {
+      color: var(--colors--text-primary);
+      font-size: var(--font-sizes--card-title)
+    }
+
+    .work_link:is(:hover, :focus-visible) .work_title {
+      color: var(--colors--accent)
+    }
+
+    .work_link:is(:hover, :focus-visible) .work_cover {
+      border-color: var(--colors--accent)
+    }
+
+    :is(.job_item, .review_item) {
+      grid-template-columns: 1fr;
+      gap: var(--sizes--space-xs) 2rem;
+      padding: 1.75rem 0
+    }
+
+    .job_item+.job_item,
+    .review_item+.review_item {
+      border-top: var(--sizes--line) dashed var(--colors--border)
+    }
+
+    :is(.job_date, .review_place) {
+      color: var(--colors--text-secondary);
+      font-size: var(--font-sizes--text-meta)
+    }
+
+    .reviews_intro {
+      color: var(--colors--text-secondary)
+    }
+
+    .job_role {
+      font-size: var(--font-sizes--role)
+    }
+
+    :is(.job_text, .job_points) {
+      max-width: var(--sizes--measure);
+      margin-top: var(--sizes--space-xs);
+      color: var(--colors--text-secondary);
+      line-height: var(--sizes--leading-text)
+    }
+
+    .job_points {
+      padding-left: 1.1rem
+    }
+
+    .job_point {
+      margin-top: 0.35rem
+    }
+
+    .review_quote {
+      max-width: var(--sizes--measure);
+      margin-top: var(--sizes--space-xs);
+      line-height: var(--sizes--leading-text)
+    }
+
+    .review_stars {
+      width: 6rem;
+      height: 1.2rem
+    }
+
+    .star_defs {
+      position: absolute;
+      width: 0;
+      height: 0
+    }
+
+    .star_shape {
+      fill: var(--colors--text-primary);
+      stroke: var(--colors--text-primary);
+      stroke-width: 2;
+      stroke-linejoin: round
+    }
+
+    .skills_name {
+      margin: var(--sizes--space-sm) 0 0;
+      font-size: var(--font-sizes--text-regular)
+    }
+
+    .skills_list {
+      gap: 0.45rem;
+      margin-top: var(--sizes--space-xs)
+    }
+
+    .skills_tag {
+      padding: 0.1rem 0.45rem;
+      border-radius: 0.125rem;
+      background: color-mix(in srgb, var(--colors--text-primary) 9%, var(--colors--background));
+      font-size: var(--font-sizes--text-meta)
+    }
+
+    .cert_list {
+      gap: 0.6rem
+    }
+
+    .cert_link {
+      gap: 0.45rem
+    }
+
+    .cert_link.button {
+      min-height: 0;
+      padding: 0.45rem 0.7rem;
+      border-radius: 0.375rem;
+      background: color-mix(in srgb, var(--colors--text-primary) 6%, var(--colors--background));
+      font-size: var(--font-sizes--text-meta)
+    }
+
+    .footer_component {
+      padding: 0 var(--sizes--gutter) 5rem;
+      font-size: var(--font-sizes--text-footer)
+    }
+
+    .footer_layout {
+      gap: 0.75rem;
+      padding: var(--sizes--space-md) 0;
+      border-top: var(--sizes--line) solid var(--colors--border)
+    }
+
+    .footer_text {
+      color: var(--colors--text-secondary)
+    }
+
+    .footer_button {
+      gap: var(--sizes--space-xs)
+    }
+
+    .footer_button.button {
+      background: transparent
+    }
+
+    .footer_button.button:is(:hover, :focus-visible, :active) {
+      background: var(--colors--surface)
+    }
+
+    @media (prefers-reduced-motion:no-preference) {
+      .button {
+        transition: color var(--motion--duration-fast) var(--motion--ease), background-color var(--motion--duration-fast) var(--motion--ease), border-color var(--motion--duration-fast) var(--motion--ease)
+      }
+    }
+
+    @media screen and (min-width:768px) {
+      :is(.section-projects, .section-experience, .section-reviews, .section-skills, .section-certifications) {
+        scroll-margin-top: 4rem
+      }
+
+      .navbar_component {
+        position: sticky;
+        top: 0;
+        z-index: var(--settings--z-bar);
+        margin-top: var(--sizes--gutter);
+        padding: 0 var(--sizes--gutter)
+      }
+
+      .navbar_layout {
+        gap: var(--sizes--space-xs) var(--sizes--space-sm);
+        padding: 0.9rem 0;
+        border-bottom: var(--sizes--line) solid var(--colors--border)
+      }
+
+      .navbar_brand {
+        display: block
+      }
+
+      .navbar_menu {
+        position: static;
+        flex-wrap: wrap;
+        gap: var(--sizes--space-xs) var(--sizes--gutter);
+        padding: 0;
+        border: 0
+      }
+
+      .navbar_item {
+        flex: 0 1 auto
+      }
+
+      .navbar_link {
+        flex-direction: row;
+        min-height: 0;
+        padding: 0;
+        font-size: inherit
+      }
+
+      .navbar_icon.icon {
+        display: none
+      }
+
+      :is(.job_item, .review_item) {
+        grid-template-columns: var(--sizes--column) 1fr
+      }
+
+      .footer_component {
+        padding-bottom: 0
+      }
+    }
+  </style>
+  <!-- Snake game styles -->
+  <style>
+    .page_body.cc-playing {
+      overflow: hidden;
+      user-select: none
+    }
+
+    .navbar_component.cc-playing {
+      position: static
+    }
+
+    .navbar_menu.cc-playing {
+      display: none
+    }
+
+    .game_canvas {
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: var(--settings--z-canvas);
+      pointer-events: none
+    }
+
+    .game_panel {
+      position: fixed;
+      inset: auto 0 0;
+      z-index: var(--settings--z-panel);
+      flex-wrap: wrap;
+      column-gap: var(--sizes--space-sm);
+      overflow-y: auto;
+      height: var(--sizes--panel-mobile);
+      padding: var(--sizes--space-sm);
+      border-left: var(--sizes--line) solid var(--colors--border);
+      background: var(--colors--background);
+      font-size: var(--font-sizes--text-sm);
+      text-transform: uppercase
+    }
+
+    .game_actions {
+      justify-content: space-between;
+      width: 100%
+    }
+
+    .game_control {
+      gap: var(--sizes--space-xs);
+      min-height: var(--sizes--touch);
+      border: 0;
+      background: transparent;
+      color: inherit;
+      font-family: inherit;
+      text-transform: uppercase;
+      cursor: pointer
+    }
+
+    .game_control:is(:hover, :focus-visible) {
+      color: var(--colors--accent)
+    }
+
+    .game_pad {
+      grid-template-columns: repeat(3, var(--sizes--touch));
+      justify-content: center;
+      gap: var(--sizes--space-2xs)
+    }
+
+    .game_key {
+      height: var(--sizes--touch);
+      border: 0;
+      background: var(--colors--surface);
+      color: inherit;
+      cursor: pointer
+    }
+
+    .game_key.cc-up {
+      grid-column: 2
+    }
+
+    .game_key.cc-left {
+      grid-area: 2/1
+    }
+
+    .game_key.cc-down {
+      grid-area: 2/2
+    }
+
+    .game_key.cc-right {
+      grid-area: 2/3
+    }
+
+    .game_key:is(:hover, :focus-visible, :active, .cc-on) {
+      background: var(--colors--text-primary);
+      color: var(--colors--background)
+    }
+
+    .game_message {
+      order: 1;
+      overflow: hidden;
+      width: 100%
+    }
+
+    .game_stats {
+      flex-grow: 1;
+      min-width: 8rem
+    }
+
+    .game_stat {
+      gap: var(--sizes--space-sm)
+    }
+
+    .game_end {
+      position: fixed;
+      top: var(--sizes--space-sm);
+      left: var(--sizes--space-sm);
+      z-index: var(--settings--z-alert);
+      max-width: var(--sizes--card);
+      padding: var(--sizes--space-sm);
+      border: var(--sizes--line) solid var(--colors--border);
+      background: var(--colors--background)
+    }
+
+    .button.cc-end {
+      margin-top: var(--sizes--space-sm)
+    }
+
+    @media screen and (max-width:767px) {
+      .game_panel {
+        display: grid;
+        grid-template: "pad actions" auto "pad stats" auto "message message" auto/auto 1fr;
+        align-content: center;
+        gap: var(--sizes--space-2xs) var(--sizes--space-sm);
+        padding: var(--sizes--space-2xs) var(--sizes--space-xs);
+        font-size: 0.7rem;
+        line-height: 1.4
+      }
+
+      .game_actions {
+        grid-area: actions
+      }
+
+      .game_control {
+        gap: 0.25rem;
+        min-height: 2rem;
+        padding: 0;
+        font-size: inherit
+      }
+
+      .game_pad {
+        grid-area: pad;
+        grid-template-columns: repeat(3, 2.25rem);
+        gap: 0.1875rem
+      }
+
+      .game_key {
+        height: 2.25rem
+      }
+
+      .game_stats {
+        grid-area: stats;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        column-gap: var(--sizes--space-sm);
+        min-width: 0
+      }
+
+      .game_message {
+        grid-area: message;
+        height: 1.4em;
+        white-space: nowrap;
+        text-overflow: ellipsis
+      }
+    }
+
+    @media screen and (min-width:768px) {
+      .page_body.cc-playing {
+        padding-right: var(--sizes--panel)
+      }
+
+      .navbar_menu.cc-playing {
+        display: flex
+      }
+
+      .game_panel {
+        inset: 0 0 0 auto;
+        flex-direction: column;
+        flex-wrap: nowrap;
+        width: var(--sizes--panel);
+        height: auto
+      }
+
+      .game_actions {
+        flex-direction: column;
+        width: auto
+      }
+
+      .game_message {
+        order: 0;
+        width: auto;
+        height: 5rem
+      }
+
+      .game_stats {
+        flex-grow: 0
+      }
+    }
+  </style>
+</head>
+
+<body class="page_body">
+  <svg class="star_defs" aria-hidden="true" focusable="false">
+    <defs>
+      <pattern id="star-pattern" width="24" height="24" patternUnits="userSpaceOnUse">
+        <path class="star_shape"
+          d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.12 2.12 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.12 2.12 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.12 2.12 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.12 2.12 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.12 2.12 0 0 0 1.597-1.16z">
+        </path>
+      </pattern>
+    </defs>
+  </svg>
+  <div class="page-wrapper">
+    <header class="navbar_component">
+      <a class="skip-link" href="#main">Skip to content</a>
+      <nav class="container" aria-label="Main">
+        <div class="navbar_layout u-flex u-flex-wrap u-items-center u-justify-between"><b class="navbar_brand"
+            data-food>Zahid Hasan Munna</b>
+          <ul class="navbar_menu u-list-unstyled u-flex" role="list">
+            <li class="navbar_item"><a class="navbar_link u-flex u-items-center" href="#projects" data-food><svg
+                  aria-hidden="true" class="navbar_icon icon u-flex-shrink-0" fill="none" stroke="currentColor"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+                  <path
+                    d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z">
+                  </path>
+                </svg>Projects</a></li>
+            <li class="navbar_item"><a class="navbar_link u-flex u-items-center" href="#experience" data-food><svg
+                  aria-hidden="true" class="navbar_icon icon u-flex-shrink-0" fill="none" stroke="currentColor"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+                  <path d="M12 12h.01"></path>
+                  <path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path>
+                  <path d="M22 13a18.15 18.15 0 0 1-20 0"></path>
+                  <rect height="14" rx="2" width="20" x="2" y="6"></rect>
+                </svg>Experience</a></li>
+            <li class="navbar_item"><a class="navbar_link u-flex u-items-center" href="#reviews" data-food><svg
+                  aria-hidden="true" class="navbar_icon icon u-flex-shrink-0" fill="none" stroke="currentColor"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+                  <path
+                    d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z">
+                  </path>
+                </svg>Reviews</a></li>
+            <li class="navbar_item"><a class="navbar_link u-flex u-items-center" href="#skills" data-food><svg
+                  aria-hidden="true" class="navbar_icon icon u-flex-shrink-0" fill="none" stroke="currentColor"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+                  <path
+                    d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z">
+                  </path>
+                </svg>Skills</a></li>
+            <li class="navbar_item"><a class="navbar_link u-flex u-items-center" href="#certifications" data-food><svg
+                  aria-hidden="true" class="navbar_icon icon u-flex-shrink-0" fill="none" stroke="currentColor"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+                  <path
+                    d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526">
+                  </path>
+                  <circle cx="12" cy="8" r="6"></circle>
+                </svg>Certificates</a></li>
+          </ul>
+        </div>
+      </nav>
+    </header>
+    <main class="main_component" id="main">
+      <section class="section-hero u-spacing-block u-spacing-inline" id="hero" aria-labelledby="hero_title">
+        <div class="container">
+          <h1 class="hero_title u-heading-h1" id="hero_title" data-food>Hi, I’m Zahid.</h1>
+          <p class="hero_text" data-food>I’m a front-end developer and Lead Webflow Developer at Tinyflow and co-founder
+            of Flowmania, based in Dhaka. I build websites, and tools for building them. 5+ years, 30+ Webflow projects
+            and 50+ custom-coded projects. Open to remote and on-site work.</p>
+          <p class="hero_text cc-contact" data-food>Say hi at <a class="hero_mail"
+              href="mailto:developerzahidhasanmunna@gmail.com">developerzahidhasanmunna@gmail.com</a></p>
+          <ul class="hero_social u-list-unstyled u-flex u-flex-wrap" role="list">
+            <li class="hero_social-item"><a class="hero_social-link u-flex u-items-center"
+                href="https://github.com/Developer-Zahid" target="_blank" rel="['noopener']" data-food><svg
+                  aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+                  <path d="M18 19a5 5 0 0 1-5-5v8"></path>
+                  <path
+                    d="M9 20H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h3.9a2 2 0 0 1 1.69.9l.81 1.2a2 2 0 0 0 1.67.9H20a2 2 0 0 1 2 2v5">
+                  </path>
+                  <circle cx="13" cy="12" r="2"></circle>
+                  <circle cx="20" cy="19" r="2"></circle>
+                </svg>GitHub</a></li>
+            <li class="hero_social-item"><a class="hero_social-link u-flex u-items-center"
+                href="https://www.linkedin.com/in/zahid-hasan-munna/" target="_blank" rel="['noopener']" data-food><svg
+                  aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+                  <path d="M12 12h.01"></path>
+                  <path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path>
+                  <path d="M22 13a18.15 18.15 0 0 1-20 0"></path>
+                  <rect height="14" rx="2" width="20" x="2" y="6"></rect>
+                </svg>LinkedIn</a></li>
+            <li class="hero_social-item"><a class="hero_social-link u-flex u-items-center"
+                href="https://x.com/ZahidHa45112113" target="_blank" rel="['noopener']" data-food><svg
+                  aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+                  <circle cx="12" cy="12" r="4"></circle>
+                  <path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"></path>
+                </svg>X</a></li>
+            <li class="hero_social-item"><a class="hero_social-link u-flex u-items-center"
+                href="https://www.youtube.com/@frontend-css-simplified" target="_blank" rel="['noopener']"
+                data-food><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+                  <path
+                    d="M9 9.003a1 1 0 0 1 1.517-.859l4.997 2.997a1 1 0 0 1 0 1.718l-4.997 2.997A1 1 0 0 1 9 14.996z">
+                  </path>
+                  <circle cx="12" cy="12" r="10"></circle>
+                </svg>YouTube</a></li>
+            <li class="hero_social-item"><a class="hero_social-link u-flex u-items-center"
+                href="https://codepen.io/DeveloperZahid" target="_blank" rel="['noopener']" data-food><svg
+                  aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor"
+                  stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+                  <path d="m18 16 4-4-4-4"></path>
+                  <path d="m6 8-4 4 4 4"></path>
+                  <path d="m14.5 4-5 16"></path>
+                </svg>CodePen</a></li>
+            <li class="hero_social-item"><a class="hero_social-link u-flex u-items-center"
+                href="https://wa.me/8801992409030" target="_blank" rel="['noopener']" data-food><svg aria-hidden="true"
+                  class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linecap="round"
+                  stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+                  <path
+                    d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719">
+                  </path>
+                </svg>WhatsApp</a></li>
+          </ul>
+          <a class="hero_button button u-inline-flex u-items-center" download="Zahid-Hasan-Munna-Resume.pdf"
+            href="Zahid-Hasan-Munna-Resume.pdf" data-food><svg aria-hidden="true" class="icon u-flex-shrink-0"
+              fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+              viewbox="0 0 24 24">
+              <path d="M12 15V3"></path>
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+              <path d="m7 10 5 5 5-5"></path>
+            </svg>Download resume</a>
+        </div>
+      </section>
+      <section class="section-projects u-spacing-inline" id="projects" aria-labelledby="projects_title">
+        <div class="container section_layout u-spacing-block">
+          <h2 class="projects_title u-heading-h2 u-flex u-items-center" id="projects_title" data-food><svg
+              aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linecap="round"
+              stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+              <path
+                d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z">
+              </path>
+            </svg>Projects</h2>
+          <div class="tabs_list u-inline-flex" id="filters" role="radiogroup" aria-label="Filter projects"></div>
+          <ul class="work_list u-list-unstyled u-grid" id="work" role="list"></ul>
+        </div>
+      </section>
+      <section class="section-experience u-spacing-inline" id="experience" aria-labelledby="experience_title">
+        <div class="container section_layout u-spacing-block">
+          <h2 class="experience_title u-heading-h2 u-flex u-items-center" id="experience_title" data-food><svg
+              aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linecap="round"
+              stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+              <path d="M12 12h.01"></path>
+              <path d="M16 6V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path>
+              <path d="M22 13a18.15 18.15 0 0 1-20 0"></path>
+              <rect height="14" rx="2" width="20" x="2" y="6"></rect>
+            </svg>Experience</h2>
+          <ul class="job_list u-list-unstyled" role="list">
+            <li class="job_item u-grid">
+              <div class="job_who" data-food><b class="job_company u-block">Flowmania</b><span
+                  class="job_date">Present</span></div>
+              <div class="job_content">
+                <h3 class="job_role" data-food>Co-founder</h3>
+                <p class="job_text" data-food>Lead web development for clients and set development standards.</p>
+              </div>
+            </li>
+            <li class="job_item u-grid">
+              <div class="job_who" data-food><b class="job_company u-block">Tinyflow</b><span class="job_date">May 2024
+                  to present</span></div>
+              <div class="job_content">
+                <h3 class="job_role" data-food>Lead Webflow Developer</h3>
+                <p class="job_text" data-food>Lead key client projects from build to launch, including client
+                  communication, SEO and QA.</p>
+                <ul class="job_points">
+                  <li class="job_point" data-food>Lead and manage a team while going deeper into advanced Webflow and
+                    technical and on-page SEO.</li>
+                  <li class="job_point" data-food>Helped Tinyflow earn its Webflow Partner certification.</li>
+                  <li class="job_point" data-food>Built an in-house modular CSS starter framework that all client
+                    Webflow projects are built on.</li>
+                  <li class="job_point" data-food>Built a custom CMS update automation where no Webflow REST API covered
+                    the need, after studying how Webflow works internally.</li>
+                  <li class="job_point" data-food>Took on advanced GSAP animation work for a partner agency whose
+                    developers couldn’t handle it.</li>
+                  <li class="job_point" data-food>Migrated several Webflow sites to Astro and Next.js with Sanity,
+                    customizing Sanity so marketing teams can edit as easily as in Webflow.</li>
+                  <li class="job_point" data-food>Learned Vue and Nuxt to build a client site, with a Python toolkit
+                    that turns their Google Sheet blog data into Markdown.</li>
+                  <li class="job_point" data-food>Built a version of the Stan (All-in-One Creator Store) homepage in
+                    Vue.</li>
+                  <li class="job_point" data-food>Learned to build Webflow apps and Chrome extensions that speed up
+                    Webflow development.</li>
+                </ul>
+              </div>
+            </li>
+            <li class="job_item u-grid">
+              <div class="job_who" data-food><b class="job_company u-block">Success Mind Institute</b><span
+                  class="job_date">Jul 2023 to Mar 2024</span></div>
+              <div class="job_content">
+                <h3 class="job_role" data-food>Web Development Instructor</h3>
+                <p class="job_text" data-food>Taught HTML, CSS, JavaScript and Figma-to-web to groups of 20 to 30.</p>
+                <ul class="job_points">
+                  <li class="job_point" data-food>Created YouTube videos for the institute that explain web development
+                    concepts.</li>
+                  <li class="job_point" data-food>Drew on earlier classroom teaching to teach 20 to 30 students online.
+                  </li>
+                </ul>
+              </div>
+            </li>
+            <li class="job_item u-grid">
+              <div class="job_who" data-food><b class="job_company u-block">SoClose Dhaka</b><span class="job_date">Nov
+                  2021 to Mar 2024</span></div>
+              <div class="job_content">
+                <h3 class="job_role" data-food>Frontend Web Developer</h3>
+                <p class="job_text" data-food>Built interfaces for web apps and integrated them with Laravel back ends.
+                </p>
+                <ul class="job_points">
+                  <li class="job_point" data-food>Was the only front-end developer, working with a senior and an intern
+                    Laravel developer.</li>
+                  <li class="job_point" data-food>Learned Laravel and PHP, basic SQL, XAMPP, Ajax, advanced jQuery and
+                    jQuery plugins.</li>
+                  <li class="job_point" data-food>Replaced a slow, data-heavy Bootstrap accordion with a custom jQuery
+                    and CSS component.</li>
+                  <li class="job_point" data-food>Designed the UI/UX for the company’s e-commerce site from competitor
+                    research, then built it with the MERN stack after a course at Creative IT Institute.</li>
+                  <li class="job_point" data-food>Picked up Redux, Zustand, Zod and React Hook Form along the way.</li>
+                  <li class="job_point" data-food>Built an advanced CRM front end with Leaflet and Google Maps APIs and
+                    option-based chatbot building.</li>
+                  <li class="job_point" data-food>Helped our Flutter developer build mobile UI.</li>
+                </ul>
+              </div>
+            </li>
+            <li class="job_item u-grid">
+              <div class="job_who" data-food><b class="job_company u-block">Fiverr</b><span class="job_date">Sep 2019 to
+                  Mar 2024</span></div>
+              <div class="job_content">
+                <h3 class="job_role" data-food>Freelance Frontend Developer</h3>
+                <p class="job_text" data-food>Level One Seller with a 5-star rating.</p>
+                <ul class="job_points">
+                  <li class="job_point" data-food>Learned clear client communication, meeting deadlines and running
+                    several projects on my own.</li>
+                  <li class="job_point" data-food>Learned Svelte for a client project and delivered it.</li>
+                  <li class="job_point" data-food>Built responsive email signatures that work across popular email
+                    providers.</li>
+                </ul>
+              </div>
+            </li>
+            <li class="job_item u-grid">
+              <div class="job_who" data-food><b class="job_company u-block">Themefisher</b><span class="job_date">Jun to
+                  Oct 2019</span></div>
+              <div class="job_content">
+                <h3 class="job_role" data-food>Web Developer Intern</h3>
+                <p class="job_text" data-food>HTML, CSS, JavaScript and responsive development.</p>
+                <ul class="job_points">
+                  <li class="job_point" data-food>Learned semantic layout and efficient CSS class naming.</li>
+                  <li class="job_point" data-food>Picked up a workflow toolkit including Git, Gulp and Webpack.</li>
+                </ul>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="section-reviews u-spacing-inline" id="reviews" aria-labelledby="reviews_title">
+        <div class="container section_layout u-spacing-block">
+          <h2 class="reviews_title u-heading-h2 u-flex u-items-center" id="reviews_title" data-food><svg
+              aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linejoin="round"
+              stroke-width="2" viewbox="0 0 24 24">
+              <path
+                d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z">
+              </path>
+            </svg>Client reviews</h2>
+          <p class="reviews_intro" data-food>From <a class="reviews_link" href="https://www.fiverr.com/developer_zahid"
+              target="_blank" rel="['noopener']">my Fiverr profile<svg aria-hidden="true" class="icon u-flex-shrink-0"
+                fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+                <path d="M7 7h10v10"></path>
+                <path d="M7 17 17 7"></path>
+              </svg></a></p>
+          <ul class="review_list u-list-unstyled" role="list">
+            <li class="review_item u-grid" data-food>
+              <div class="review_who"><b class="review_name u-block">Connor Gibson</b><span class="review_place">United
+                  Kingdom</span></div>
+              <div class="review_content"><svg class="review_stars u-block" role="img" aria-label="5 out of 5 stars"
+                  viewBox="0 0 120 24">
+                  <rect width="120" height="24" fill="url(#star-pattern)" />
+                </svg>
+                <blockquote class="review_quote">Absolutely phenomenal service from Zahid, he went truly above and
+                  beyond. The attention to detail was second to none. For cost, quality and time - this is definitely
+                  one of (if not the) best developer on Fiverr. Absolutely wonderful service. Great job.</blockquote>
+              </div>
+            </li>
+            <li class="review_item u-grid" data-food>
+              <div class="review_who"><b class="review_name u-block">JoshJWGM</b><span class="review_place">United
+                  States</span></div>
+              <div class="review_content"><svg class="review_stars u-block" role="img" aria-label="5 out of 5 stars"
+                  viewBox="0 0 120 24">
+                  <rect width="120" height="24" fill="url(#star-pattern)" />
+                </svg>
+                <blockquote class="review_quote">Zahid did a tremendous job on our project. Excellent communication and
+                  attention to detail. From beginning to end, he was highly professional and responsive. We are already
+                  in communication so that we can work on many other projects together.</blockquote>
+              </div>
+            </li>
+            <li class="review_item u-grid" data-food>
+              <div class="review_who"><b class="review_name u-block">humzacj</b><span class="review_place">United
+                  Kingdom</span></div>
+              <div class="review_content"><svg class="review_stars u-block" role="img" aria-label="5 out of 5 stars"
+                  viewBox="0 0 120 24">
+                  <rect width="120" height="24" fill="url(#star-pattern)" />
+                </svg>
+                <blockquote class="review_quote">Completed in less than 8 hours, easy communication and high quality
+                  final product. best person i have ever worked with and will definitely be working with again.
+                </blockquote>
+              </div>
+            </li>
+            <li class="review_item u-grid" data-food>
+              <div class="review_who"><b class="review_name u-block">jane16</b><span class="review_place">United
+                  States</span></div>
+              <div class="review_content"><svg class="review_stars u-block" role="img" aria-label="5 out of 5 stars"
+                  viewBox="0 0 120 24">
+                  <rect width="120" height="24" fill="url(#star-pattern)" />
+                </svg>
+                <blockquote class="review_quote">This has been my best experience on Fiverr. He is great at
+                  communicating and helping you get what you want.</blockquote>
+              </div>
+            </li>
+            <li class="review_item u-grid" data-food>
+              <div class="review_who"><b class="review_name u-block">Connor Gibson</b><span class="review_place">United
+                  Kingdom</span></div>
+              <div class="review_content"><svg class="review_stars u-block" role="img" aria-label="5 out of 5 stars"
+                  viewBox="0 0 120 24">
+                  <rect width="120" height="24" fill="url(#star-pattern)" />
+                </svg>
+                <blockquote class="review_quote">Zahid is so incredibly talented. The work blows me away every time,
+                  honestly it's such great quality. 5/5.</blockquote>
+              </div>
+            </li>
+            <li class="review_item u-grid" data-food>
+              <div class="review_who"><b class="review_name u-block">humzacj</b><span class="review_place">United
+                  Kingdom</span></div>
+              <div class="review_content"><svg class="review_stars u-block" role="img" aria-label="5 out of 5 stars"
+                  viewBox="0 0 120 24">
+                  <rect width="120" height="24" fill="url(#star-pattern)" />
+                </svg>
+                <blockquote class="review_quote">Worked with Zahid before and will definitely be working with him in my
+                  future endeavours. He goes above and beyond and makes any changes almost immediately.</blockquote>
+              </div>
+            </li>
+            <li class="review_item u-grid" data-food>
+              <div class="review_who"><b class="review_name u-block">jane16</b><span class="review_place">United
+                  States</span></div>
+              <div class="review_content"><svg class="review_stars u-block" role="img" aria-label="5 out of 5 stars"
+                  viewBox="0 0 120 24">
+                  <rect width="120" height="24" fill="url(#star-pattern)" />
+                </svg>
+                <blockquote class="review_quote">Zahid is easy to work with and a professional developer. Highly
+                  recommend his work.</blockquote>
+              </div>
+            </li>
+            <li class="review_item u-grid" data-food>
+              <div class="review_who"><b class="review_name u-block">JoshJWGM</b><span class="review_place">United
+                  States</span></div>
+              <div class="review_content"><svg class="review_stars u-block" role="img" aria-label="5 out of 5 stars"
+                  viewBox="0 0 120 24">
+                  <rect width="120" height="24" fill="url(#star-pattern)" />
+                </svg>
+                <blockquote class="review_quote">Great job as usual. Will continue to use zahid for our front end work!
+                </blockquote>
+              </div>
+            </li>
+            <li class="review_item u-grid" data-food>
+              <div class="review_who"><b class="review_name u-block">JoshJWGM</b><span class="review_place">United
+                  States</span></div>
+              <div class="review_content"><svg class="review_stars u-block" role="img" aria-label="5 out of 5 stars"
+                  viewBox="0 0 120 24">
+                  <rect width="120" height="24" fill="url(#star-pattern)" />
+                </svg>
+                <blockquote class="review_quote">Good clean code! Will continue to work with this seller.</blockquote>
+              </div>
+            </li>
+            <li class="review_item u-grid" data-food>
+              <div class="review_who"><b class="review_name u-block">JoshJWGM</b><span class="review_place">United
+                  States</span></div>
+              <div class="review_content"><svg class="review_stars u-block" role="img" aria-label="5 out of 5 stars"
+                  viewBox="0 0 120 24">
+                  <rect width="120" height="24" fill="url(#star-pattern)" />
+                </svg>
+                <blockquote class="review_quote">Great job and very detailed!</blockquote>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+      <section class="section-skills u-spacing-inline" id="skills" aria-labelledby="skills_title">
+        <div class="container section_layout u-spacing-block">
+          <h2 class="skills_title u-heading-h2 u-flex u-items-center" id="skills_title" data-food><svg
+              aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linecap="round"
+              stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+              <path
+                d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z">
+              </path>
+            </svg>Skills</h2>
+          <div class="skills_group">
+            <h3 class="skills_name" data-food>Webflow</h3>
+            <ul class="skills_list u-list-unstyled u-flex u-flex-wrap" role="list">
+              <li class="skills_tag" data-food>CMS</li>
+              <li class="skills_tag" data-food>API</li>
+              <li class="skills_tag" data-food>Cloud</li>
+              <li class="skills_tag" data-food>Localization</li>
+              <li class="skills_tag" data-food>MCP</li>
+              <li class="skills_tag" data-food>WebMCP</li>
+              <li class="skills_tag" data-food>automation</li>
+              <li class="skills_tag" data-food>app development</li>
+              <li class="skills_tag" data-food>Finsweet Attributes</li>
+              <li class="skills_tag" data-food>Client-First</li>
+              <li class="skills_tag" data-food>Lumos</li>
+              <li class="skills_tag" data-food>Mast</li>
+              <li class="skills_tag" data-food>Saddle</li>
+              <li class="skills_tag" data-food>Flowkit</li>
+              <li class="skills_tag" data-food>Relume</li>
+              <li class="skills_tag" data-food>Advanced CMS</li>
+              <li class="skills_tag" data-food>Optimize</li>
+              <li class="skills_tag" data-food>Webflow Chrome extensions</li>
+              <li class="skills_tag" data-food>Custom code</li>
+              <li class="skills_tag" data-food>Modular CSS frameworks</li>
+            </ul>
+          </div>
+          <div class="skills_group">
+            <h3 class="skills_name" data-food>Code</h3>
+            <ul class="skills_list u-list-unstyled u-flex u-flex-wrap" role="list">
+              <li class="skills_tag" data-food>HTML</li>
+              <li class="skills_tag" data-food>CSS</li>
+              <li class="skills_tag" data-food>SCSS</li>
+              <li class="skills_tag" data-food>JavaScript</li>
+              <li class="skills_tag" data-food>jQuery</li>
+              <li class="skills_tag" data-food>React</li>
+              <li class="skills_tag" data-food>Next.js</li>
+              <li class="skills_tag" data-food>Vue</li>
+              <li class="skills_tag" data-food>Nuxt</li>
+              <li class="skills_tag" data-food>Astro</li>
+              <li class="skills_tag" data-food>Svelte</li>
+              <li class="skills_tag" data-food>Tailwind</li>
+              <li class="skills_tag" data-food>Bootstrap</li>
+              <li class="skills_tag" data-food>shadcn/ui</li>
+              <li class="skills_tag" data-food>HTML email signatures</li>
+              <li class="skills_tag" data-food>Redux</li>
+              <li class="skills_tag" data-food>Zustand</li>
+              <li class="skills_tag" data-food>Zod</li>
+              <li class="skills_tag" data-food>React Hook Form</li>
+              <li class="skills_tag" data-food>Ajax</li>
+              <li class="skills_tag" data-food>jQuery plugins</li>
+              <li class="skills_tag" data-food>BEM</li>
+              <li class="skills_tag" data-food>Figma to web</li>
+            </ul>
+          </div>
+          <div class="skills_group">
+            <h3 class="skills_name" data-food>Motion</h3>
+            <ul class="skills_list u-list-unstyled u-flex u-flex-wrap" role="list">
+              <li class="skills_tag" data-food>GSAP</li>
+              <li class="skills_tag" data-food>Anime.js</li>
+              <li class="skills_tag" data-food>Three.js</li>
+              <li class="skills_tag" data-food>WebGL</li>
+              <li class="skills_tag" data-food>CSS animations</li>
+              <li class="skills_tag" data-food>Framer Motion</li>
+              <li class="skills_tag" data-food>Lottie</li>
+              <li class="skills_tag" data-food>Spline</li>
+              <li class="skills_tag" data-food>Rive</li>
+            </ul>
+          </div>
+          <div class="skills_group">
+            <h3 class="skills_name" data-food>Quality</h3>
+            <ul class="skills_list u-list-unstyled u-flex u-flex-wrap" role="list">
+              <li class="skills_tag" data-food>Semantic markup</li>
+              <li class="skills_tag" data-food>accessibility</li>
+              <li class="skills_tag" data-food>schema markup</li>
+              <li class="skills_tag" data-food>technical and on-page SEO</li>
+              <li class="skills_tag" data-food>performance</li>
+              <li class="skills_tag" data-food>cross-browser testing</li>
+              <li class="skills_tag" data-food>Google Analytics</li>
+            </ul>
+          </div>
+          <div class="skills_group">
+            <h3 class="skills_name" data-food>Integrations</h3>
+            <ul class="skills_list u-list-unstyled u-flex u-flex-wrap" role="list">
+              <li class="skills_tag" data-food>REST APIs</li>
+              <li class="skills_tag" data-food>webhooks</li>
+              <li class="skills_tag" data-food>Cloudflare Workers</li>
+              <li class="skills_tag" data-food>n8n</li>
+              <li class="skills_tag" data-food>Zapier</li>
+              <li class="skills_tag" data-food>Make</li>
+              <li class="skills_tag" data-food>HubSpot</li>
+              <li class="skills_tag" data-food>Airtable</li>
+              <li class="skills_tag" data-food>Memberstack</li>
+              <li class="skills_tag" data-food>Git</li>
+              <li class="skills_tag" data-food>Gulp</li>
+              <li class="skills_tag" data-food>Claude Code</li>
+              <li class="skills_tag" data-food>Leaflet</li>
+              <li class="skills_tag" data-food>Google Maps API</li>
+              <li class="skills_tag" data-food>Chatbot building</li>
+              <li class="skills_tag" data-food>Webpack</li>
+              <li class="skills_tag" data-food>Chrome extensions</li>
+            </ul>
+          </div>
+          <div class="skills_group">
+            <h3 class="skills_name" data-food>Back end and data</h3>
+            <ul class="skills_list u-list-unstyled u-flex u-flex-wrap" role="list">
+              <li class="skills_tag" data-food>Node.js</li>
+              <li class="skills_tag" data-food>Express</li>
+              <li class="skills_tag" data-food>MongoDB</li>
+              <li class="skills_tag" data-food>MERN stack</li>
+              <li class="skills_tag" data-food>PHP</li>
+              <li class="skills_tag" data-food>Laravel</li>
+              <li class="skills_tag" data-food>SQL</li>
+              <li class="skills_tag" data-food>XAMPP</li>
+              <li class="skills_tag" data-food>Python</li>
+            </ul>
+          </div>
+          <div class="skills_group">
+            <h3 class="skills_name" data-food>CMS and migration</h3>
+            <ul class="skills_list u-list-unstyled u-flex u-flex-wrap" role="list">
+              <li class="skills_tag" data-food>Sanity</li>
+              <li class="skills_tag" data-food>Webflow to Astro</li>
+              <li class="skills_tag" data-food>Webflow to Next.js</li>
+              <li class="skills_tag" data-food>Markdown pipelines</li>
+            </ul>
+          </div>
+          <div class="skills_group">
+            <h3 class="skills_name" data-food>Design and teamwork</h3>
+            <ul class="skills_list u-list-unstyled u-flex u-flex-wrap" role="list">
+              <li class="skills_tag" data-food>UI/UX design</li>
+              <li class="skills_tag" data-food>Team leadership</li>
+              <li class="skills_tag" data-food>Client communication</li>
+              <li class="skills_tag" data-food>Project management</li>
+              <li class="skills_tag" data-food>Teaching</li>
+              <li class="skills_tag" data-food>YouTube content creation</li>
+            </ul>
+          </div>
+
+        </div>
+      </section>
+      <section class="section-certifications u-spacing-inline" id="certifications"
+        aria-labelledby="certifications_title">
+        <div class="container section_layout u-spacing-block">
+          <h2 class="certifications_title u-heading-h2 u-flex u-items-center" id="certifications_title" data-food><svg
+              aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linecap="round"
+              stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+              <path
+                d="m15.477 12.89 1.515 8.526a.5.5 0 0 1-.81.47l-3.58-2.687a1 1 0 0 0-1.197 0l-3.586 2.686a.5.5 0 0 1-.81-.469l1.514-8.526">
+              </path>
+              <circle cx="12" cy="8" r="6"></circle>
+            </svg>Certifications</h2>
+          <ul class="cert_list u-list-unstyled u-flex u-flex-wrap" role="list">
+            <li class="cert_item"><a class="cert_link button u-inline-flex u-items-center"
+                href="https://developer-zahid.github.io/Webflow-Certificates/Merged-Webflow-Partner-Certificate.pdf"
+                target="_blank" rel="['noopener']" data-food>Partner<svg aria-hidden="true" class="icon u-flex-shrink-0"
+                  fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  viewbox="0 0 24 24">
+                  <path d="M7 7h10v10"></path>
+                  <path d="M7 17 17 7"></path>
+                </svg></a></li>
+            <li class="cert_item"><a class="cert_link button u-inline-flex u-items-center"
+                href="https://developer-zahid.github.io/Webflow-Certificates/Merged-Webflow-Layouts-Level-2-Certificate.pdf"
+                target="_blank" rel="['noopener']" data-food>Layouts Level 2<svg aria-hidden="true"
+                  class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linecap="round"
+                  stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+                  <path d="M7 7h10v10"></path>
+                  <path d="M7 17 17 7"></path>
+                </svg></a></li>
+            <li class="cert_item"><a class="cert_link button u-inline-flex u-items-center"
+                href="https://developer-zahid.github.io/Webflow-Certificates/Merged-Webflow-Layouts-Level-1-Certificate.pdf"
+                target="_blank" rel="['noopener']" data-food>Layouts Level 1<svg aria-hidden="true"
+                  class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linecap="round"
+                  stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+                  <path d="M7 7h10v10"></path>
+                  <path d="M7 17 17 7"></path>
+                </svg></a></li>
+            <li class="cert_item"><a class="cert_link button u-inline-flex u-items-center"
+                href="https://developer-zahid.github.io/Webflow-Certificates/Merged-Webflow-CMS-Certificate.pdf"
+                target="_blank" rel="['noopener']" data-food>CMS<svg aria-hidden="true" class="icon u-flex-shrink-0"
+                  fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                  viewbox="0 0 24 24">
+                  <path d="M7 7h10v10"></path>
+                  <path d="M7 17 17 7"></path>
+                </svg></a></li>
+            <li class="cert_item"><a class="cert_link button u-inline-flex u-items-center"
+                href="https://developer-zahid.github.io/Webflow-Certificates/Merged-Webflow-101-Certificate.pdf"
+                target="_blank" rel="['noopener']" data-food>Webflow 101<svg aria-hidden="true"
+                  class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linecap="round"
+                  stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+                  <path d="M7 7h10v10"></path>
+                  <path d="M7 17 17 7"></path>
+                </svg></a></li>
+          </ul>
+        </div>
+      </section>
+    </main>
+    <footer class="footer_component">
+      <div class="container">
+        <div class="footer_layout u-flex u-flex-wrap u-items-center u-justify-between"><span class="footer_text">© 2026
+            Zahid Hasan Munna</span><button type="button" class="footer_button button u-inline-flex u-items-center"
+            id="play"><svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor"
+              stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24">
+              <line x1="6" x2="10" y1="11" y2="11"></line>
+              <line x1="8" x2="8" y1="9" y2="13"></line>
+              <line x1="15" x2="15.01" y1="12" y2="12"></line>
+              <line x1="18" x2="18.01" y1="10" y2="10"></line>
+              <path
+                d="M17.32 5H6.68a4 4 0 0 0-3.978 3.59l-.017.152C2.604 9.416 2 14.456 2 16a3 3 0 0 0 3 3c1 0 1.5-.5 2-1l1.414-1.414A2 2 0 0 1 9.828 16h4.344a2 2 0 0 1 1.414.586L17 18c.5.5 1 1 2 1a3 3 0 0 0 3-3c0-1.545-.604-6.584-.685-7.258q-.01-.075-.017-.151A4 4 0 0 0 17.32 5">
+              </path>
+            </svg>Play Snake</button></div>
+      </div>
+    </footer>
+  </div>
+  <script type="module">
+    const items = [
+      {
+        category: "Websites",
+        title: "Flowmania",
+        description: "Website project",
+        url: "https://flowmania.agency/"
+      },
+      {
+        category: "Websites",
+        title: "Workstreet",
+        description: "Website project",
+        url: "https://www.workstreet.com/"
+      },
+      {
+        category: "Websites",
+        title: "Fourthwall",
+        description: "Website project",
+        url: "https://fourthwall.com/"
+      },
+      {
+        category: "Websites",
+        title: "Tinyflow",
+        description: "Website project",
+        url: "https://www.tinyflow.agency/"
+      },
+      {
+        category: "Websites",
+        title: "Nasdaily",
+        description: "Website project",
+        url: "https://nasdaily.com/"
+      },
+      {
+        category: "Websites",
+        title: "Usarion",
+        description: "Design and build agency for SaaS and AI teams",
+        url: "https://www.usarion.com/"
+      },
+      {
+        category: "Websites",
+        title: "Filllo",
+        description: "Digital design agency",
+        url: "https://filllo.com/"
+      },
+      {
+        category: "Websites",
+        title: "Full Court",
+        description: "Ecommerce helpdesk",
+        url: "https://full-court-new.webflow.io/"
+      },
+      {
+        category: "Websites",
+        title: "Leading Cards",
+        description: "Virtual cards for advertisers",
+        url: "https://www.leadingcards.com/"
+      },
+      {
+        category: "Tools",
+        title: "HTML to Webflow Converter",
+        description: "Turns HTML and CSS into Webflow elements",
+        url: "https://html-to-webflow-converter.netlify.app/"
+      },
+      {
+        category: "Tools",
+        title: "Meta Head Tag Builder",
+        description: "Generates SEO and social tags",
+        url: "https://developer-zahid.github.io/Meta-Head-Builder/"
+      },
+      {
+        category: "Tools",
+        title: "Fluid Typography Generator",
+        description: "Creates fluid CSS type sizes",
+        url: "https://developer-zahid.github.io/Fluid-Typography-Generator/"
+      },
+      {
+        category: "Tools",
+        title: "CSS nth-child Generator",
+        description: "Builds selectors for repeating sequences",
+        url: "https://developer-zahid.github.io/css-nth-child-generator/"
+      },
+      {
+        category: "Tools",
+        title: "CSS Aspect Ratio Calculator",
+        description: "Calculates ratios and outputs CSS",
+        url: "https://developer-zahid.github.io/css-aspect-ratio-calculator/"
+      },
+      {
+        category: "Tools",
+        title: "Brand Previewer",
+        description: "Previews brand assets across platforms",
+        url: "https://developer-zahid.github.io/BrandPreview/"
+      },
+      {
+        category: "Tools",
+        title: "Stripe Mask Reveal Generator",
+        description: "Creates image reveal animations",
+        url: "https://developer-zahid.github.io/Stripe-Mask-Reveal-Generator/"
+      },
+      {
+        category: "Extensions",
+        title: "Breakpoint Remover",
+        description: "Removes extra breakpoints in Webflow",
+        url: "https://chromewebstore.google.com/detail/jgbhmadhjoliblokbgjohbddkmjfhcoi"
+      },
+      {
+        category: "Extensions",
+        title: "Attribute Class Enhancer",
+        description: "Speeds up attribute and class work",
+        url: "https://chromewebstore.google.com/detail/imkdnfefmnlmjokgnnlikaehpfdpeejd"
+      },
+      {
+        category: "Extensions",
+        title: "Video Information Extractor",
+        description: "Pulls video details for Webflow projects",
+        url: "https://chromewebstore.google.com/detail/khkagiaafciefiminfjcohefpeimfdkf"
+      },
+      {
+        category: "Experiments",
+        title: "GSAP Split and Scramble",
+        description: "Text effect",
+        url: "https://developer-zahid.github.io/GSAP-Split-and-Scramble-Text-Effect/"
+      },
+      {
+        category: "Experiments",
+        title: "CSS macOS Dock",
+        description: "Hover effect in CSS",
+        url: "https://developer-zahid.github.io/CSS-MacOS-Dock-Hover/"
+      },
+      {
+        category: "Experiments",
+        title: "CSS Impossible Carousel",
+        description: "Carousel built with CSS",
+        url: "https://css-impossible-carousel.netlify.app/"
+      },
+      {
+        category: "Websites",
+        title: "Don't Die Summit (clone)",
+        description: "Webflow recreation",
+        url: "https://dont-die-summit-clone.webflow.io/"
+      },
+      {
+        category: "Websites",
+        title: "Classica (Dribbble clone)",
+        description: "Webflow recreation",
+        url: "https://classica-dribbble-clone.webflow.io/"
+      },
+      {
+        category: "Tools",
+        title: "Code Minifier & Obfuscator",
+        description: "Minifies and obfuscates HTML, CSS and JavaScript",
+        url: "https://developer-zahid.github.io/Code-Minify-and-Obfuscator/"
+      },
+      {
+        category: "Landing pages",
+        title: "Fabby She",
+        description: "Website or landing page",
+        url: "https://fabby-she.netlify.app/"
+      },
+      {
+        category: "Landing pages",
+        title: "A2 Exterminators",
+        description: "Website or landing page",
+        url: "https://developer-zahid.github.io/A2-Exterminators/"
+      },
+      {
+        category: "Landing pages",
+        title: "Greenville Outdoor Living",
+        description: "Website or landing page",
+        url: "https://developer-zahid.github.io/Greenville-Outdoor-Living/"
+      },
+      {
+        category: "Landing pages",
+        title: "Hop Business",
+        description: "Website or landing page",
+        url: "https://developer-zahid.github.io/Hop-Business-Landing-Page/"
+      },
+      {
+        category: "Landing pages",
+        title: "Kacper XP",
+        description: "Website or landing page",
+        url: "https://kacper-xp-website.netlify.app/"
+      },
+      {
+        category: "Landing pages",
+        title: "TR Telecoms",
+        description: "Website or landing page",
+        url: "https://tr-telecoms-website.netlify.app/"
+      },
+      {
+        category: "Landing pages",
+        title: "CryptoKitties (clone)",
+        description: "Website or landing page",
+        url: "https://cryptokitties-clone.netlify.app/"
+      },
+      {
+        category: "Landing pages",
+        title: "Clickdown",
+        description: "Website or landing page",
+        url: "https://clickdown.netlify.app/"
+      },
+      {
+        category: "Landing pages",
+        title: "SDOC",
+        description: "Website or landing page",
+        url: "https://sdoc-dev-z.netlify.app/"
+      },
+      {
+        category: "Landing pages",
+        title: "Source Raffles",
+        description: "Website or landing page",
+        url: "https://source-raffles-dev-z.netlify.app/"
+      },
+      {
+        category: "Landing pages",
+        title: "Valcartier",
+        description: "Website or landing page",
+        url: "https://valcartier.netlify.app/"
+      },
+      {
+        category: "Landing pages",
+        title: "Pure Living",
+        description: "Website or landing page",
+        url: "https://developer-zahid.github.io/Pure-living/"
+      },
+      {
+        category: "Landing pages",
+        title: "Influencer (animated)",
+        description: "Website or landing page",
+        url: "https://influencer-animated-dev-z.netlify.app/"
+      },
+      {
+        category: "Landing pages",
+        title: "Kaff Coffee Webshop",
+        description: "Website or landing page",
+        url: "https://kaff-coffee-webshop.netlify.app/"
+      },
+      {
+        category: "Landing pages",
+        title: "Ourformation",
+        description: "Website or landing page",
+        url: "https://ourformation.netlify.app/"
+      },
+      {
+        category: "Landing pages",
+        title: "Business Landing",
+        description: "Website or landing page",
+        url: "https://business-landing-dev-z.netlify.app/"
+      },
+      {
+        category: "Landing pages",
+        title: "DGTALSPACE",
+        description: "Website or landing page",
+        url: "https://dgtalspace-landing-page.netlify.app/"
+      },
+      {
+        category: "Landing pages",
+        title: "EEE",
+        description: "Website or landing page",
+        url: "https://eee-dev-z.netlify.app/"
+      },
+      {
+        category: "Landing pages",
+        title: "App Name",
+        description: "Website or landing page",
+        url: "https://app-name-dev-z.netlify.app/"
+      },
+      {
+        category: "Landing pages",
+        title: "Kids Play Ground",
+        description: "Website or landing page",
+        url: "https://kids-play-ground.netlify.app/"
+      },
+      {
+        category: "Landing pages",
+        title: "6ixGuns",
+        description: "Website or landing page",
+        url: "https://6ixguns-dev-z.netlify.app/"
+      },
+      {
+        category: "Landing pages",
+        title: "Small Event Website",
+        description: "Website or landing page",
+        url: "https://small-event-website.netlify.app/"
+      },
+      {
+        category: "Landing pages",
+        title: "Clothy (clone)",
+        description: "Website or landing page",
+        url: "https://clothy-clone.netlify.app/"
+      },
+      {
+        category: "Landing pages",
+        title: "Blvck Tumbler",
+        description: "Website or landing page",
+        url: "https://blvck-tumbler-dev-z.netlify.app/"
+      },
+      {
+        category: "Landing pages",
+        title: "ABC Landing",
+        description: "Website or landing page",
+        url: "https://developer-zahid.github.io/ABC-landing/"
+      },
+      {
+        category: "Landing pages",
+        title: "Pharm Web Template",
+        description: "Website or landing page",
+        url: "https://pharm-web-template.netlify.app/"
+      },
+      {
+        category: "Landing pages",
+        title: "Engineering Consultancy",
+        description: "Website or landing page",
+        url: "https://engineering-consultancy.netlify.app/"
+      },
+      {
+        category: "Landing pages",
+        title: "Novecology Design",
+        description: "Website or landing page",
+        url: "https://new-novecology-design.netlify.app/"
+      },
+      {
+        category: "Landing pages",
+        title: "Renovation",
+        description: "Website or landing page",
+        url: "https://renovation-dev-z.netlify.app/"
+      },
+      {
+        category: "Landing pages",
+        title: "Eco Property",
+        description: "Website or landing page",
+        url: "https://eco-property-dev-z.netlify.app/"
+      },
+      {
+        category: "Landing pages",
+        title: "Car Repair",
+        description: "Website or landing page",
+        url: "https://car-repair-dev-z.netlify.app/"
+      },
+      {
+        category: "Landing pages",
+        title: "Vanguard Motors",
+        description: "Website or landing page",
+        url: "https://vanguard-motors-dev-z.netlify.app/"
+      },
+      {
+        category: "Landing pages",
+        title: "Portfolio (LEDP)",
+        description: "Website or landing page",
+        url: "https://portfolio-ledp-project.netlify.app/"
+      },
+      {
+        category: "Landing pages",
+        title: "Kerstfesst",
+        description: "Website or landing page",
+        url: "https://kerstfesst-dev-z.netlify.app/"
+      },
+      {
+        category: "Landing pages",
+        title: "Coming Soon Page",
+        description: "Website or landing page",
+        url: "https://common-coming-soon-page.netlify.app/"
+      },
+      {
+        category: "Landing pages",
+        title: "Error Page Template",
+        description: "Website or landing page",
+        url: "https://common-error-page.netlify.app/"
+      },
+      {
+        category: "Experiments",
+        title: "GSAP Motion Intro",
+        description: "Animation or UI experiment",
+        url: "https://gsap-motion-intro.netlify.app/"
+      },
+      {
+        category: "Experiments",
+        title: "Fruity Hero Slider",
+        description: "Animation or UI experiment",
+        url: "https://fruity-hero-slider.netlify.app/"
+      },
+      {
+        category: "Experiments",
+        title: "jQuery Stacking Card Slider",
+        description: "Animation or UI experiment",
+        url: "https://developer-zahid.github.io/JQuery-Stacking-Card-Slider/"
+      },
+      {
+        category: "Experiments",
+        title: "Chatbase Features Slider (clone)",
+        description: "Animation or UI experiment",
+        url: "https://developer-zahid.github.io/Chatbase-Features-Slider-Clone/"
+      },
+      {
+        category: "Experiments",
+        title: "V7 Labs Team Slider (clone)",
+        description: "Animation or UI experiment",
+        url: "https://developer-zahid.github.io/V7-Labs-Team-Slider-Clone/"
+      },
+      {
+        category: "Experiments",
+        title: "Clipy & Splity Slider",
+        description: "Animation or UI experiment",
+        url: "https://developer-zahid.github.io/Clipy-and-Splity-Slider/"
+      },
+      {
+        category: "Experiments",
+        title: "Filter Sliders",
+        description: "Animation or UI experiment",
+        url: "https://developer-zahid.github.io/Filter-Sliders/"
+      },
+      {
+        category: "Experiments",
+        title: "Timeline Animation",
+        description: "Animation or UI experiment",
+        url: "https://timeline-animation-dev-z.netlify.app/"
+      },
+      {
+        category: "Experiments",
+        title: "Huly Gradient Glow Border",
+        description: "Animation or UI experiment",
+        url: "https://developer-zahid.github.io/Huly-Animated-Gradient-Glow-Border/"
+      },
+      {
+        category: "Experiments",
+        title: "CSS View Transitions",
+        description: "Animation or UI experiment",
+        url: "https://developer-zahid.github.io/CSS-View-Transitions-Effect/"
+      },
+      {
+        category: "Experiments",
+        title: "Intersection Observer",
+        description: "Animation or UI experiment",
+        url: "https://intersection-observer-dev-z.netlify.app/"
+      },
+      {
+        category: "Experiments",
+        title: "Vanilla Typed.js",
+        description: "Animation or UI experiment",
+        url: "https://vanilla-typed-js.netlify.app/"
+      },
+      {
+        category: "Experiments",
+        title: "CSS Magic Camera",
+        description: "Animation or UI experiment",
+        url: "https://css-magic-camera-dev-z.netlify.app/"
+      },
+      {
+        category: "Experiments",
+        title: "CSS Helicopter",
+        description: "Animation or UI experiment",
+        url: "https://css-helicopter.netlify.app/"
+      },
+      {
+        category: "Experiments",
+        title: "CSS Theme Toggler",
+        description: "Animation or UI experiment",
+        url: "https://css-theme-toggler.netlify.app/"
+      },
+      {
+        category: "Experiments",
+        title: "CSS-Only Skeleton Sprite Game",
+        description: "Animation or UI experiment",
+        url: "https://developer-zahid.github.io/CSS-Only-Skeleton-Sprite-Sheets-Game/"
+      },
+      {
+        category: "Experiments",
+        title: "Number Guess Game",
+        description: "Animation or UI experiment",
+        url: "https://number-guess-game-dev-z.netlify.app/"
+      },
+      {
+        category: "Experiments",
+        title: "Typewriter Effect (plugin)",
+        description: "Animation or UI experiment",
+        url: "https://github.com/Developer-Zahid/TypewriterEffect"
+      },
+      {
+        category: "Experiments",
+        title: "CSS only Animated CTA Button",
+        description: "Animation or UI experiment",
+        url: "https://codepen.io/DeveloperZahid/full/ogjoXPa"
+      },
+      {
+        category: "Experiments",
+        title: "Ribbon Infographic Animation using GSAP",
+        description: "Animation or UI experiment",
+        url: "https://codepen.io/DeveloperZahid/full/raOzJQK"
+      }
+    ];
+    const list = document.getElementById("work"), bar = document.getElementById("filters");
+    list.innerHTML = items.map(({ category: c, title: n, description: t, url: u }) => `<li class="work_item" data-c="${c}"><a class="work_link" href="${u}" target="_blank" rel="noopener"><div class="work_cover u-grid u-place-center" data-food>${n}<img class="work_img" src="https://s0.wp.com/mshots/v1/${encodeURIComponent(u)}?w=640&h=400" alt="" width="640" height="400" loading="lazy"></div><b class="work_title" data-food>${n} <svg aria-hidden="true" class="icon u-flex-shrink-0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24"><path d="M7 7h10v10"></path> <path d="M7 17 17 7"></path></svg></b><span class="work_text u-block" data-food>${t}</span></a></li>`).join("");
+    list.addEventListener("error", e => e.target.remove(), true);
+    ["All", "Websites", "Landing pages", "Tools", "Extensions", "Experiments"].forEach((c, i) => {
+      const l = document.createElement("label"); l.className = "tabs_option";
+      l.innerHTML = `<input class="tabs_input" type="radio" name="filter" value="${c}"${i ? "" : " checked"}><span class="tabs_label u-block" data-food>${c}</span>`;
+      bar.append(l)
+    });
+    bar.addEventListener("change", e => { const c = e.target.value;[...list.children].forEach(l => l.hidden = c !== "All" && l.dataset.c !== c) });;
+  </script>
+  <!-- Snake game script -->
+  <script type="module">
+    (() => {
+      const btn = document.getElementById("play"), N = 18;
+      let cv, x, hud, W, H, COLS, ROWS, snake, dir, next, grow, score, time, running, over, eaten = [], timer, clock;
+      const D = { ArrowUp: [0, -1], ArrowDown: [0, 1], ArrowLeft: [-1, 0], ArrowRight: [1, 0], w: [0, -1], s: [0, 1], a: [-1, 0], d: [1, 0] };
+      const css = v => getComputedStyle(document.documentElement).getPropertyValue(v);
+      let audio;
+      const beep = () => { if (!audio) return; const o = audio.createOscillator(), v = audio.createGain(), t = audio.currentTime; o.type = "square"; o.frequency.setValueAtTime(440, t); o.frequency.exponentialRampToValueAtTime(880, t + .08); v.gain.setValueAtTime(.06, t); v.gain.exponentialRampToValueAtTime(.001, t + .12); o.connect(v).connect(audio.destination); o.start(t); o.stop(t + .12) };
+      let screen = 1;
+      const SEL = "[data-food]", play = on => ["body", ".navbar_component", ".navbar_menu"].forEach(q => document.querySelector(q).classList.toggle("cc-playing", on));
+      const level = () => screen, delay = () => Math.max(80, 150 - (screen - 1) * 8);
+      // What the player can actually see: the whole box for filled items, otherwise only the text lines and icons
+      const boxes = e => {
+        if (e.matches(".work_cover,.hero_button,.cert_link,.skills_tag,.tabs_label,.footer_button")) return [e.getBoundingClientRect()];
+        const out = [...e.querySelectorAll("svg")].map(n => n.getBoundingClientRect()), w = document.createTreeWalker(e, NodeFilter.SHOW_TEXT), r = document.createRange();
+        while (w.nextNode()) if (w.currentNode.textContent.trim()) { r.selectNodeContents(w.currentNode); out.push(...r.getClientRects()) } return out
+      };
+      const reach = b => b.width && b.bottom > 5 && b.top < ROWS * N - 5 && b.left < COLS * N && b.right > 0;
+      const food = () => [...document.querySelectorAll(SEL)].filter(e => getComputedStyle(e).visibility !== "hidden").map(e => [e, boxes(e).filter(reach)]).filter(([, l]) => l.length);
+      function stats(msg) {
+        const t = new Date(time * 1000).toISOString().slice(11, 19);
+        hud.querySelector(".game_stats").innerHTML = [["Speed", Math.round(1000 / delay())], ["Level", level()], ["Score", score], ["Time", t]].map(([k, v]) => `<div class="game_stat u-flex u-justify-between"><span class="game_label">${k}</span><b class="game_value">${v}</b></div>`).join("");
+        if (msg !== undefined) hud.querySelector("output").textContent = msg;
+      }
+      function end(win) {
+        running = false; over = true; clearTimeout(timer);
+        const m = document.createElement("div"); m.className = "game_end"; m.setAttribute("role", "alert");
+        m.innerHTML = (win ? "<b>You win!</b><p>Catch a heart from Zahid</p>" : "<b>Game over</b><p>It happens :( Let’s try again?</p>") + '<button type="button" class="button cc-end">Exit</button>';
+        m.querySelector("button").addEventListener("click", () => { stop(); scrollTo({ top: 0, behavior: "instant" }) });
+        document.body.append(m);
+        if (win) {
+          x.clearRect(0, 0, W, H); x.fillStyle = css("--colors--accent");
+          ["0110110", "1111111", "1111111", "0111110", "0011100", "0001000"].forEach((row, r) => [...row].forEach((v, c) => { if (+v) x.fillRect((COLS / 2 - 3.5 + c | 0) * N + 1, (ROWS / 2 - 3 + r | 0) * N + 1, N - 3, N - 3) }))
+        }
+      }
+      function draw() {
+        x.clearRect(0, 0, W, H); x.fillStyle = css("--colors--text-primary");
+        x.globalAlpha = .07; for (let r = 0; r < ROWS; r++)for (let c = 0; c < COLS; c++)x.fillRect(c * N + 1, r * N + 1, N - 3, N - 3);
+        x.globalAlpha = 1; snake.forEach(([c, r], i) => { x.fillStyle = i ? css("--colors--text-primary") : css("--colors--accent"); x.fillRect(c * N + 1, r * N + 1, N - 3, N - 3) });
+      }
+      function step() {
+        if (!running) return;
+        dir = next; const h = [(snake[0][0] + dir[0] + COLS) % COLS, (snake[0][1] + dir[1] + ROWS) % ROWS];
+        if (snake.slice(0, grow ? snake.length : -1).some(p => p[0] === h[0] && p[1] === h[1])) { stats("Press Reset to replay"); end(false); return }
+        snake.unshift(h); if (grow) grow--; else snake.pop();
+        const cx = h[0] * N + N / 2, cy = h[1] * N + N / 2;
+        const hit = food().find(([, l]) => l.some(b => cx > b.left - 4 && cx < b.right + 4 && cy > b.top - 4 && cy < b.bottom + 4));
+        if (hit) {
+          const e = hit[0]; e.style.visibility = "hidden"; eaten.push(e); beep(); grow++; score++;
+          const bar = e.closest(".tabs_list"); if (bar && [...bar.querySelectorAll(".tabs_label")].every(t => t.style.visibility === "hidden")) { bar.style.visibility = "hidden"; eaten.push(bar) }
+          stats("Ate: " + (e.textContent.trim().slice(0, 28) || "project cover"));
+        }
+        if (!food().length) { if (scrollY + innerHeight >= document.documentElement.scrollHeight - 2) { stats("You ate the whole site!"); end(true); return } else { screen++; scrollBy({ top: ROWS * N * .85, behavior: "instant" }); stats("Level " + screen) } }
+        draw(); timer = setTimeout(step, delay());
+      }
+      function toggle() { if (over) return; running = !running; clearTimeout(timer); stats(running ? "" : "Paused"); if (running) timer = setTimeout(step, delay()) }
+      function restore() { eaten.forEach(e => e.style.visibility = ""); eaten = [] }
+      function reset() {
+        clearTimeout(timer); document.querySelector(".game_end")?.remove(); restore(); scrollTo({ top: 0, behavior: "instant" });
+        W = cv.width = innerWidth; H = cv.height = innerHeight; const side = W > 767;
+        COLS = Math.floor((W - (side ? 230 : 0)) / N); ROWS = Math.floor((H - (side ? 0 : 120)) / N);
+
+        snake = [[2, 1], [1, 1], [0, 1]]; dir = next = [1, 0]; grow = score = time = 0; screen = 1; running = over = false; draw(); stats("Press Start or an arrow key");
+      }
+      function turn(d) { if (over) return; if (d[0] !== -dir[0] || d[1] !== -dir[1]) next = d; if (!running) toggle() }
+      function lit(e, on) { const d = D[e.key] || D[e.key.toLowerCase()]; if (d) hud.querySelector(`[data-k="${Object.keys(D).find(k => D[k] + "" === d + "")}"]`).classList.toggle("cc-on", on) }
+      const release = e => lit(e, false);
+      function key(e) {
+        const d = D[e.key] || D[e.key.toLowerCase()]; lit(e, true);
+        if (e.key === "Escape") stop(); else if (d) turn(d); else if (e.key === " ") toggle(); else return; e.preventDefault()
+      }
+      function stop() { clearTimeout(timer); clearInterval(clock); restore(); document.querySelector(".game_end")?.remove(); document.querySelector(".page-wrapper").inert = false; play(false); cv.remove(); hud.remove(); removeEventListener("keydown", key); removeEventListener("keyup", release); removeEventListener("resize", reset); btn.focus() }
+      btn.addEventListener("click", () => {
+        play(true);
+        audio ??= new AudioContext(); audio.resume();
+        cv = document.createElement("canvas"); cv.className = "game_canvas";
+        hud = document.createElement("aside"); hud.className = "game_panel u-flex u-justify-between";
+        hud.innerHTML = `<div class="game_actions u-flex"><button type="button" class="game_control u-flex u-items-center" data-a="toggle"><svg class="icon u-flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></svg> Start / Pause</button><button type="button" class="game_control u-flex u-items-center" data-a="reset"><svg class="icon u-flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /> <path d="M3 3v5h5" /></svg> Reset</button><button type="button" class="game_control u-flex u-items-center" data-a="stop"><svg class="icon u-flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></svg> Exit</button></div>
+ <div class="game_pad u-grid">${["Up", "Left", "Down", "Right"].map(n => `<button type="button" class="game_key cc-${n.toLowerCase()} u-grid u-place-center" data-k="Arrow${n}" aria-label="${n}">${{ Up: '<svg class="icon u-flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6" /></svg>', Down: '<svg class="icon u-flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6" /></svg>', Left: '<svg class="icon u-flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6" /></svg>', Right: '<svg class="icon u-flex-shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6" /></svg>' }[n]}</button>`).join("")}</div>
+ <output class="game_message u-block" aria-live="polite"></output><div class="game_stats"></div>`;
+        hud.addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; b.blur(); b.dataset.k ? turn(D[b.dataset.k]) : ({ toggle, reset, stop })[b.dataset.a]() });
+        document.body.append(cv, hud); getSelection().removeAllRanges(); document.querySelector(".page-wrapper").inert = true; x = cv.getContext("2d"); btn.blur(); reset();
+        clock = setInterval(() => { if (running) { time++; stats() } }, 1000);
+        addEventListener("keydown", key); addEventListener("keyup", release); addEventListener("resize", reset);
+      });
+    })();
+  </script>
 </body>
+
 </html>
